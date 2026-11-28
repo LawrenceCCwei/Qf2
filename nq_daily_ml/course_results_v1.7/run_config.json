@@ -1,0 +1,95 @@
+{
+  "capital": 1000000.0,
+  "annual_risk_target": 0.12,
+  "gross_cap": 1.5,
+  "market_cap": 0.75,
+  "covariance_window": 60,
+  "covariance_min": 45,
+  "daily_dollar_vol_floor": 25,
+  "primary_horizon": 252,
+  "alternative_horizon": 60,
+  "ewma_span": 20,
+  "minimum_fit_rows": 1250,
+  "calibration_min": 200,
+  "risk_floor": 1,
+  "cost_bps": [
+    0,
+    5,
+    10
+  ],
+  "cost_floor_fraction": 0.25,
+  "test_years": [
+    2024,
+    2025,
+    2026
+  ],
+  "validation_year_offset": -3,
+  "calibration_year_offsets": [
+    -2,
+    -1
+  ],
+  "seed": 42,
+  "bootstrap_block": 20,
+  "bootstrap_draws": 10000,
+  "stress_dates": [
+    "2020-04-20",
+    "2020-04-21",
+    "2020-04-22"
+  ],
+  "available_at": "Assumed session end; no actual publication timestamps",
+  "terminal": "Liquidate at last complete common close; suppress rebalance",
+  "mlp": [
+    {
+      "hidden_layer_sizes": [
+        8
+      ],
+      "alpha": 0.02
+    },
+    {
+      "hidden_layer_sizes": [
+        16
+      ],
+      "alpha": 0.05
+    }
+  ],
+  "extra_trees": [
+    {
+      "max_depth": 4,
+      "min_samples_leaf": 60
+    },
+    {
+      "max_depth": 7,
+      "min_samples_leaf": 40
+    }
+  ],
+  "version": "v1.7",
+  "calendar_mode": "observed_union_fallback",
+  "decision_timezone": "America/Chicago",
+  "cutoff": "Assumed after all session closes",
+  "material_exposure_gap": 0.05,
+  "calendar_verified": false,
+  "order_unique_key": [
+    "asset",
+    "fill_session"
+  ],
+  "decision_rule": "Last eligible market-session cutoff before scheduled fill",
+  "risk_snapshot_rule": "Latest complete covariance strictly available before modeled execution",
+  "modeled_chicago_clock": {
+    "decision_and_covariance_hour": 22,
+    "execution_hour": 16
+  },
+  "closing_cost_policy": "Use last available positive floor known before execution",
+  "first_score_date": "2024-01-02",
+  "last_score_date": "2026-11-25",
+  "snapshot_sha256": {
+    "NQ": "5d51c6c3586dfccb74f79674836150bcd03038e39853d35e8e1598df46840417",
+    "GC": "01cfd7288f9f4b3106a9cad3800b8cfbc77e257635ffa6c5afb181d604e75352",
+    "CL": "415b138292041824bd30e07feef9d103a70e934b555461c1761c071ffc8d0db2"
+  },
+  "eligible_headline_years": [
+    2024,
+    2025,
+    2026
+  ],
+  "excluded_candidate_years": []
+}
