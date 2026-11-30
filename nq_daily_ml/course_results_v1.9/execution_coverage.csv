@@ -1,0 +1,34 @@
+strategy,year,attempted,filled,missing_quotes,stale_held,closed_held,floor_blocked,gross_cap_breaches,fill_coverage
+A CL standalone,2024,251,251,0,0,0,0,0,1.0
+A CL standalone,2025,252,252,0,0,0,0,0,1.0
+A CL standalone,2026,227,227,0,0,0,0,0,1.0
+A GC standalone,2024,250,250,0,0,0,0,0,1.0
+A GC standalone,2025,252,252,0,0,0,0,0,1.0
+A GC standalone,2026,226,226,0,0,0,0,0,1.0
+A NQ standalone,2024,251,251,0,0,0,0,0,1.0
+A NQ standalone,2025,252,252,0,0,0,0,0,1.0
+A NQ standalone,2026,227,227,0,0,0,0,0,1.0
+B Sign,2024,752,752,0,0,0,0,1,1.0
+B Sign,2025,755,755,0,0,0,0,1,1.0
+B Sign,2026,681,681,0,0,0,0,0,1.0
+C Continuous,2024,753,753,0,0,0,0,0,1.0
+C Continuous,2025,751,751,0,0,0,0,4,1.0
+C Continuous,2026,681,681,0,0,0,0,0,1.0
+C capped weak trend,2024,753,753,0,0,0,0,0,1.0
+C capped weak trend,2025,756,756,0,0,0,0,0,1.0
+C capped weak trend,2026,681,681,0,0,0,0,0,1.0
+EWMA,2024,747,747,0,0,0,0,3,1.0
+EWMA,2025,756,756,0,0,0,0,0,1.0
+EWMA,2026,681,681,0,0,0,0,0,1.0
+Extra Trees,2024,742,742,0,0,0,0,5,1.0
+Extra Trees,2025,756,756,0,0,0,0,0,1.0
+Extra Trees,2026,681,681,0,0,0,0,0,1.0
+Extra Trees constant,2024,753,753,0,0,0,0,0,1.0
+Extra Trees constant,2025,751,751,0,0,0,0,4,1.0
+Extra Trees constant,2026,681,681,0,0,0,0,0,1.0
+MLP,2024,747,747,0,0,0,0,3,1.0
+MLP,2025,756,756,0,0,0,0,0,1.0
+MLP,2026,681,681,0,0,0,0,0,1.0
+MLP constant,2024,753,753,0,0,0,0,0,1.0
+MLP constant,2025,751,751,0,0,0,0,4,1.0
+MLP constant,2026,681,681,0,0,0,0,0,1.0

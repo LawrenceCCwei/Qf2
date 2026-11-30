@@ -1,0 +1,4 @@
+,source_rows,fallback_sessions,missing_on_fallback_grid,verified_market_closures,first_source,last_source,official_calendar_verified,range_flags
+NQ,6613,6632,19,,2000-09-18,2026-11-25,False,24
+GC,6586,6632,46,,2000-08-30,2026-11-25,False,441
+CL,6594,6632,38,,2000-08-23,2026-11-25,False,7

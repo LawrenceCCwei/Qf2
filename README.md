@@ -1,11 +1,14 @@
 # Qf2
 Qf2 nthu
 
-## Current course project v1.8
+## Current course project v1.9
 
-- [Research plan](course_project_plan_v1.8.md)
-- [Executed notebook](nq_daily_ml/course_project_trend_ml_v1.8.ipynb)
-- [Results and audit tables](nq_daily_ml/course_results_v1.8)
-- [Frozen NQ, GC and CL data manifest](nq_daily_ml/data/course_history/manifest.json)
+- [Research plan](course_project_plan_v1.9.md)
+- [Executed notebook](nq_daily_ml/course_project_trend_ml_v1.9.ipynb)
+- [Results and audit tables](nq_daily_ml/course_results_v1.9)
+- [Frozen NQ, GC and CL snapshot manifest](nq_daily_ml/data/course_history_v1.9/manifest.json)
+- [Python requirements](requirements-v1.9.txt)
 
-To rerun locally using Python 3.14, install the packages in requirements-v1.8.txt, then open the notebook in a Jupyter client with that Python environment. Start the notebook from the repo root or nq_daily_ml. [Previous v1.7 plan](archive/plans/course_project_plan_v1.7.md) · [Previous v1.7 results](nq_daily_ml/course_results_v1.7).
+To rerun, install the requirements in a Python 3.14 environment and select it as the Jupyter kernel. Launch the notebook from the repo root or nq_daily_ml. The frozen CSV snapshots are included. The optional archive download script requires requests.
+
+[Previous v1.8 plan](course_project_plan_v1.8.md) · [Previous v1.8 results](nq_daily_ml/course_results_v1.8) · [Archived plans](archive/plans)
