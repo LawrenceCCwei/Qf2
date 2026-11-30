@@ -4,13 +4,15 @@
 
 - [Research plan and results](course_project_plan_v1.10.md)
 - [Exploratory maximum drawdown comparisons](nq_daily_ml/course_results_v1.10/drawdown_inference.csv)
+- [Python requirements for the v1.10 analysis](requirements-v1.10.txt)
 - [Executed v1.9 baseline notebook](nq_daily_ml/course_project_trend_ml_v1.9.ipynb)
 - [Baseline performance and audit tables](nq_daily_ml/course_results_v1.9)
 - [Frozen NQ, GC and CL snapshot manifest](nq_daily_ml/data/course_history_v1.9/manifest.json)
 
-To reproduce the v1.10 drawdown analysis from the existing baseline ledger, install NumPy and run:
+To reproduce the v1.10 drawdown analysis from the existing baseline ledger, run these commands from the repository root:
 
 ```sh
+python -m pip install -r requirements-v1.10.txt
 python nq_daily_ml/drawdown_inference_v1_10.py
 ```
 
