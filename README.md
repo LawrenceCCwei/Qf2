@@ -1,23 +1,19 @@
 # Qf2
 
-## Current course project v1.10
+## Stage 2 project v1.3
 
-- [Research plan and results](course_project_plan_v1.10.md)
-- [Exploratory maximum drawdown comparisons](nq_daily_ml/course_results_v1.10/drawdown_inference.csv)
-- [Python requirements for the v1.10 analysis](requirements-v1.10.txt)
-- [Executed v1.9 baseline notebook](nq_daily_ml/course_project_trend_ml_v1.9.ipynb)
-- [Cumulative net P&L with and without gold](nq_daily_ml/course_results_v1.9/cumulative_net_pnl_gold_exclusion.png)
-- [Gold exclusion performance comparison](nq_daily_ml/course_results_v1.9/gold_exclusion_comparison.csv)
-- [Baseline performance and audit tables](nq_daily_ml/course_results_v1.9)
-- [Frozen NQ, GC and CL snapshot manifest](nq_daily_ml/data/course_history_v1.9/manifest.json)
+- [Executed notebook](project_reports/v1.3/course_project_v1_3.ipynb) and [research report](project_reports/v1.3/course_project_v1_3.md)
+- [Stage 1 specification](project_reports/v1.3/stage1.md) and [assignment outline](project_reports/v1.3/outline.md)
+- [Research papers](project_reports/v1.3/materials)
+- [Cumulative net P&L](project_reports/v1.3/stage2_results/cumulative_net_pnl.png), [performance summary](project_reports/v1.3/stage2_results/summary.csv), and [daily ledger](project_reports/v1.3/stage2_results/daily_pnl.csv)
+- [ES95 risk comparisons](project_reports/v1.3/stage2_results/risk_es_intervals.csv) and [NQ/CL refit](project_reports/v1.3/stage2_results/no_gold_refit.csv)
 
-To reproduce the v1.10 drawdown analysis from the existing baseline ledger, run these commands from the repository root:
+Use Python 3.14 and install the [tested dependencies](project_reports/v1.3/requirements-stage2.txt). Select that Python environment as the Jupyter kernel, open the notebook from the repository root or its own folder, and run all cells. The notebook uses the bundled [frozen inputs](project_reports/v1.3/manifest.json) and writes to [stage2_results](project_reports/v1.3/stage2_results).
 
 ```sh
-python -m pip install -r requirements-v1.10.txt
-python nq_daily_ml/drawdown_inference_v1_10.py
+python -m pip install -r project_reports/v1.3/requirements-stage2.txt
 ```
 
-To rebuild the v1.9 baseline ledger, install [the original requirements](requirements-v1.9.txt) in a Python 3.14 environment, select it as the Jupyter kernel and run the v1.9 notebook from the repo root or `nq_daily_ml`. The frozen CSV snapshots are included. The notebook uses [robustness_runtime.py](nq_daily_ml/robustness_runtime.py) for batched Sharpe inference and the shorter-history fit. The gold exclusion backtest and figure are in code cell 13, immediately before Interpretation. The optional archive download script requires requests.
+## Earlier Qf2 research
 
-[Previous v1.9 plan](course_project_plan_v1.9.md) · [v1.8 plan](course_project_plan_v1.8.md) · [Archived plans](archive/plans)
+The earlier Qf2 notebook, plans, papers and results are in [before_v1.0](project_reports/before_v1.0/README.md). Run its commands from that archive directory. Entry points include the [v1.9 notebook](project_reports/before_v1.0/nq_daily_ml/course_project_trend_ml_v1.9.ipynb) and the [v1.10 drawdown analysis](project_reports/before_v1.0/course_project_plan_v1.10.md).

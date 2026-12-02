@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<rect width="1000" height="560" fill="white"/>
+<text x="70" y="38" font-family="Arial" font-size="22" font-weight="bold">Net P&amp;L by market</text>
+<text x="70" y="63" font-family="Arial" font-size="13" fill="#475569">2024–2026; after modeled transaction costs</text>
+<line x1="298.1" y1="115.0" x2="298.1" y2="435.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="298.1" y="462.0" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155">-100k</text>
+<line x1="438.5" y1="115.0" x2="438.5" y2="435.0" stroke="#64748b" stroke-width="2"/>
+<text x="438.5" y="462.0" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155">0k</text>
+<line x1="578.9" y1="115.0" x2="578.9" y2="435.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="578.9" y="462.0" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155">100k</text>
+<line x1="719.4" y1="115.0" x2="719.4" y2="435.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="719.4" y="462.0" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155">200k</text>
+<line x1="859.8" y1="115.0" x2="859.8" y2="435.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="859.8" y="462.0" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155">300k</text>
+<text x="70.0" y="180.0" text-anchor="start" font-family="Arial" font-size="14" fill="#334155">Continuous trend</text>
+<rect x="438.0" y="155.0" width="1.0" height="14" fill="#2563eb"/>
+<text x="245.0" y="167.0" text-anchor="end" font-family="Arial" font-size="11" fill="#334155">NQ</text>
+<rect x="438.5" y="178.0" width="452.1" height="14" fill="#d97706"/>
+<text x="245.0" y="190.0" text-anchor="end" font-family="Arial" font-size="11" fill="#334155">GC</text>
+<rect x="311.8" y="201.0" width="126.7" height="14" fill="#64748b"/>
+<text x="245.0" y="213.0" text-anchor="end" font-family="Arial" font-size="11" fill="#334155">CL</text>
+<text x="70.0" y="285.0" text-anchor="start" font-family="Arial" font-size="14" fill="#334155">MLP overlay</text>
+<rect x="438.5" y="260.0" width="151.6" height="14" fill="#2563eb"/>
+<text x="245.0" y="272.0" text-anchor="end" font-family="Arial" font-size="11" fill="#334155">NQ</text>
+<rect x="438.5" y="283.0" width="314.2" height="14" fill="#d97706"/>
+<text x="245.0" y="295.0" text-anchor="end" font-family="Arial" font-size="11" fill="#334155">GC</text>
+<rect x="356.9" y="306.0" width="81.6" height="14" fill="#64748b"/>
+<text x="245.0" y="318.0" text-anchor="end" font-family="Arial" font-size="11" fill="#334155">CL</text>
+<text x="70.0" y="390.0" text-anchor="start" font-family="Arial" font-size="14" fill="#334155">Extra Trees overlay</text>
+<rect x="438.5" y="365.0" width="94.3" height="14" fill="#2563eb"/>
+<text x="245.0" y="377.0" text-anchor="end" font-family="Arial" font-size="11" fill="#334155">NQ</text>
+<rect x="438.5" y="388.0" width="332.5" height="14" fill="#d97706"/>
+<text x="245.0" y="400.0" text-anchor="end" font-family="Arial" font-size="11" fill="#334155">GC</text>
+<rect x="345.3" y="411.0" width="93.2" height="14" fill="#64748b"/>
+<text x="245.0" y="423.0" text-anchor="end" font-family="Arial" font-size="11" fill="#334155">CL</text>
+<text x="500.0" y="518.0" text-anchor="middle" font-family="Arial" font-size="14" fill="#334155">Gold contributes most of the positive net P&amp;L</text>
+</svg>
