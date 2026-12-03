@@ -1,4 +1,4 @@
-﻿"""Exploratory position-sizing experiments for the Stage 2 whole-contract ledger."""
+"""Exploratory position-sizing experiments for the Stage 2 whole-contract ledger."""
 from __future__ import annotations
 
 import math
@@ -138,7 +138,7 @@ def es95(values, axis=-1):
     return -100 * worst.mean(axis=-1)
 
 
-def run_risk_experiments(data, yearly):
+def run_risk_experiments(data, yearly, *, no_gold_yearly=None):
     reports, inference_inputs, fold_rows, forecast_rows, alternative = [], [], [], [], []
     for markets in (bt.MARKETS, ("NQ", "CL")):
         universe = "/".join(markets)
@@ -148,7 +148,12 @@ def run_risk_experiments(data, yearly):
         multipliers = {label: np.ones_like(data["close"]) for label in labels}
         raw_two_market = {model: np.ones_like(data["close"]) for model in MODELS if model != "DOWNSIDE_Q95"}
         for year, original in yearly.items():
-            fold = original if markets == bt.MARKETS else bt.predictions_for_year(subset, year, markets)
+            if markets == bt.MARKETS:
+                fold = original
+            elif no_gold_yearly is not None:
+                fold = no_gold_yearly[year]
+            else:
+                fold = bt.predictions_for_year(subset, year, markets)
             print(f"Risk diagnostics: {universe} {year}", flush=True)
             calibration, test = fold["cal_dates"], fold["test_dates"]
             qcal, qtest, audit = downside_forecasts(subset, year, markets, fold)

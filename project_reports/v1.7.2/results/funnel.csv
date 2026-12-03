@@ -1,0 +1,9 @@
+scenario,market,multiplier_changed_days,continuous_changed_days,rounded_changed_days,notional_admitted_changed_days,final_target_changed_days,held_after_fill_changed_days,filled_delta_changed_days,decision_days,fallback_test_days
+"NQ/CL, 10%",CL,679,679,243,243,109,108,125,730,51
+"NQ/CL, 10%",NQ,680,680,113,61,46,47,46,730,50
+"Three markets, 10%",CL,511,511,76,76,65,67,85,730,51
+"Three markets, 10%",GC,669,669,83,68,50,50,62,730,61
+"Three markets, 10%",NQ,680,680,54,44,53,53,50,730,50
+"Three markets, uncapped",CL,504,504,66,66,67,67,76,730,51
+"Three markets, uncapped",GC,632,632,65,65,65,65,58,730,61
+"Three markets, uncapped",NQ,680,680,23,16,16,16,22,730,50

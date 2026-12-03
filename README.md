@@ -1,19 +1,27 @@
 # Qf2
 
-## Stage 2 project v1.3
+## Current experiment: Stage 2 v1.7.2
 
-- [Executed notebook](project_reports/v1.3/course_project_v1_3.ipynb) and [research report](project_reports/v1.3/course_project_v1_3.md)
-- [Stage 1 specification](project_reports/v1.3/stage1.md) and [assignment outline](project_reports/v1.3/outline.md)
-- [Research papers](project_reports/v1.3/materials)
-- [Cumulative net P&L](project_reports/v1.3/stage2_results/cumulative_net_pnl.png), [performance summary](project_reports/v1.3/stage2_results/summary.csv), and [daily ledger](project_reports/v1.3/stage2_results/daily_pnl.csv)
-- [ES95 risk comparisons](project_reports/v1.3/stage2_results/risk_es_intervals.csv) and [NQ/CL refit](project_reports/v1.3/stage2_results/no_gold_refit.csv)
+Compare machine-learning and rolling historical forecasts of the same downside loss in the whole-contract futures simulator. The primary, already studied 731-date sample had ES95 of 0.887% for ML Q95 and 0.993% for historical Q95. The paired 95% interval for their difference was [-0.194, -0.034] percentage points. The adjusted secondary comparison against EWMA remains inconclusive.
 
-Use Python 3.14 and install the [tested dependencies](project_reports/v1.3/requirements-stage2.txt). Select that Python environment as the Jupyter kernel, open the notebook from the repository root or its own folder, and run all cells. The notebook uses the bundled [frozen inputs](project_reports/v1.3/manifest.json) and writes to [stage2_results](project_reports/v1.3/stage2_results).
+- [Executed notebook](project_reports/v1.7.2/course_project_ml_v1_7_2.ipynb) and [reviewed protocol](project_reports/v1.7.2/course_project_ml_v1_7_2.md)
+- [Forecast scores](project_reports/v1.7.2/results/forecast_scores.csv), [portfolio summary](project_reports/v1.7.2/results/summary.csv), and [ES95 inference](project_reports/v1.7.2/results/es95_inference.csv)
+- [Full ledger and audit outputs](project_reports/v1.7.2/results) and [experiment implementation](project_reports/v1.7.2/downside_experiment.py)
+
+## Research versions
+
+| Version | Contents |
+| --- | --- |
+| [v1.7.2](project_reports/v1.7.2) | Executed downside-quantile experiment, exposure matching, and order-to-fill audit |
+| [v1.7](project_reports/v1.7/course_project_ml_improvement_v1_7.md) | The earlier proposal |
+| [v1.6](project_reports/v1.6) | [Report](project_reports/v1.6/course_project_v1_6.md), [executed notebook](project_reports/v1.6/course_project_v1_6.ipynb), [EWMA/MLP blend results](project_reports/v1.6/stage2_results/hybrid_risk_summary.csv), [risk-cap sensitivity](project_reports/v1.6/stage2_results/portfolio_risk_cap_summary.csv), and [Extra Trees environment reproduction](project_reports/v1.6/extra_trees_reproduction.py) |
+| [v1.3](project_reports/v1.3) | [Stage 1 specification](project_reports/v1.3/stage1.md), [assignment outline](project_reports/v1.3/outline.md), [original Stage 2 notebook](project_reports/v1.3/course_project_v1_3.ipynb), shared code, frozen data, and [research papers](project_reports/v1.3/materials) |
+| [Earlier Qf2](project_reports/before_v1.0/README.md) | Archived plans, v1.9 notebook, and v1.10 drawdown analysis |
+
+## Reproduce
+
+Use Python 3.14 with the [tested dependencies](project_reports/v1.3/requirements-stage2.txt). Select that environment as the Jupyter kernel. Open the desired notebook from the repository root or its version directory and run all cells. Each notebook writes to its own results directory. The new versions share the [frozen inputs](project_reports/v1.3/manifest.json) and Stage 2 implementation in v1.3.
 
 ```sh
 python -m pip install -r project_reports/v1.3/requirements-stage2.txt
 ```
-
-## Earlier Qf2 research
-
-The earlier Qf2 notebook, plans, papers and results are in [before_v1.0](project_reports/before_v1.0/README.md). Run its commands from that archive directory. Entry points include the [v1.9 notebook](project_reports/before_v1.0/nq_daily_ml/course_project_trend_ml_v1.9.ipynb) and the [v1.10 drawdown analysis](project_reports/before_v1.0/course_project_plan_v1.10.md).

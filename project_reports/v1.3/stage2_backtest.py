@@ -9,6 +9,7 @@ from __future__ import annotations
 import hashlib
 import json
 import math
+from os.path import relpath
 import sys
 from pathlib import Path
 
@@ -264,10 +265,17 @@ def predictions_for_year(data, year, markets=MARKETS):
         raise AssertionError(f"{year}: empty validation set")
     if calendar[tr_t + 2].max() > train_end or calendar[va_t + 2].max() > valid_end or calendar[ca_t + 2].max() > cal_end:
         raise AssertionError(f"{year}: a split includes an unfinished label")
+    training_by_market = []
     for i in np.flatnonzero(allowed):
         market_dates = calendar[tr_t[tr_i == i]]
         if (market_dates.max() - market_dates.min()).days <= 5 * 365.25:
             raise AssertionError(f"{year}: fewer than five training years for {MARKETS[i]}")
+        training_by_market.append({
+            "test_year": year, "market": MARKETS[i], "training_rows": len(market_dates),
+            "first_decision": market_dates.min().date().isoformat(),
+            "last_decision": market_dates.max().date().isoformat(),
+            "span_years": (market_dates.max() - market_dates.min()).days / 365.25,
+        })
     mean = x_train[:, :7].mean(axis=0)
     sd = x_train[:, :7].std(axis=0)
     sd[sd == 0] = 1.0
@@ -294,6 +302,7 @@ def predictions_for_year(data, year, markets=MARKETS):
     cal_obs = np.where(cal_mask[x_cal_t], data["target"][x_cal_t] * data["v20"][x_cal_t], np.nan)
     result = {
         "year": year, "cal_dates": x_cal_t, "test_dates": x_test_t, "models": {},
+        "training_by_market": training_by_market,
         "split": {
             "training_end": train_end.date().isoformat(),
             "validation_year": year - 3,
@@ -322,6 +331,8 @@ def predictions_for_year(data, year, markets=MARKETS):
                 )
         result["models"][name] = {
             "test_mult": test_mult, "cal_mult": cal_mult,
+            "cal_dollars": np.maximum(cal_raw, 1.0) * ratios,
+            "test_dollars": np.maximum(test_raw, 1.0) * ratios,
             "validation_mae": float(model.validation_mae),
             "hyperparameters": (
                 {"width": model.width, "weight_decay": model.decay, "epochs": model.epochs}
@@ -337,6 +348,9 @@ def predictions_for_year(data, year, markets=MARKETS):
     ewma_mult, reference, ratios = risk_multiplier(ewma_cal, cal_obs, x_cal_t, ewma_test)
     result["ewma_test"] = ewma_mult
     result["ewma_cal"], _, _ = risk_multiplier(ewma_cal, cal_obs, x_cal_t, ewma_cal)
+    result["ewma_cal_dollars"] = np.maximum(ewma_cal, 1.0) * ratios
+    result["ewma_test_dollars"] = np.maximum(ewma_test, 1.0) * ratios
+    result["ewma_reference"] = reference
     return result
 
 
@@ -437,7 +451,8 @@ def test_multipliers(data, yearly):
 
 
 def simulate(data, multipliers, trend_length=252, markets=MARKETS, *,
-             strategies=STRATEGIES, score_dates=None, liquidate=True):
+             strategies=STRATEGIES, score_dates=None, liquidate=True, position_filter=None,
+             decision_trace=None):
     test = data["test_idx"] if score_dates is None else score_dates
     calendar = data["calendar"]
     positions = np.zeros((len(strategies), 3), dtype=int)
@@ -502,6 +517,11 @@ def simulate(data, multipliers, trend_length=252, markets=MARKETS, *,
                         proposed = base[2] * multipliers[strategy][t]
                     admitted = admit(proposed, notional)
                     target_next[j, data["eligible"][t]] = admitted[data["eligible"][t]]
+                    if position_filter is not None:
+                        target_next[j] = position_filter(
+                            strategy, t, target_next[j], data["eligible"][t], cov)
+                    if decision_trace is not None:
+                        decision_trace(strategy, t, proposed, admitted, target_next[j])
             pending = target_next
             pending_floor = data["floor"][t].copy()
     result = pd.DataFrame(rows)
@@ -671,12 +691,13 @@ def position_activity(daily):
 def write_report(summary, comparisons, robustness, path):
     main_names = ("C", "MLP", "EXTRA_TREES", "EWMA", "CONST_MLP", "CONST_ET", "A", "B")
     by_name = summary.set_index("strategy")
+    stage1_link = Path(relpath(ROOT / "stage1.md", path.resolve().parent)).as_posix()
     lines = [
         "# Stage 2: Walk-forward backtest",
         "",
         "## Design",
         "",
-        "This run implements [the Stage 1 specification](../stage1.md) on the frozen NQ, GC, and CL files. "
+        f"This run implements [the Stage 1 specification]({stage1_link}) on the frozen NQ, GC, and CL files. "
         "The 2024, 2025, and 2026 models use expanding training samples, the preceding validation year, "
         "and the two years before each test year for calibration. Positions are integer contracts; orders "
         "fill at the scheduled next close only when that bar is eligible. Costs are 5 bps per side "

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<rect width="1000" height="560" fill="white"/>
+<text x="70" y="38" font-family="Arial" font-size="22" font-weight="bold">Net Sharpe difference: learned overlay minus control</text>
+<text x="70" y="63" font-family="Arial" font-size="13" fill="#475569">Bonferroni-adjusted 95% paired intervals; 10,000 draws, 20-session blocks</text>
+<line x1="434.3" y1="105.0" x2="434.3" y2="455.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="434.3" y="482.0" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155">-0.5</text>
+<line x1="558.3" y1="105.0" x2="558.3" y2="455.0" stroke="#64748b" stroke-width="2"/>
+<text x="558.3" y="482.0" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155">+0.0</text>
+<line x1="682.2" y1="105.0" x2="682.2" y2="455.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="682.2" y="482.0" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155">+0.5</text>
+<line x1="806.1" y1="105.0" x2="806.1" y2="455.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="806.1" y="482.0" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155">+1.0</text>
+<line x1="930.0" y1="105.0" x2="930.0" y2="455.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="930.0" y="482.0" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155">+1.5</text>
+<text x="70.0" y="138.0" text-anchor="start" font-family="Arial" font-size="14" fill="#334155">MLP vs C</text>
+<line x1="466.8" y1="133.0" x2="892.2" y2="133.0" stroke="#2563eb" stroke-width="4"/>
+<line x1="466.8" y1="126.0" x2="466.8" y2="140.0" stroke="#2563eb" stroke-width="2"/>
+<line x1="892.2" y1="126.0" x2="892.2" y2="140.0" stroke="#2563eb" stroke-width="2"/>
+<circle cx="657.3" cy="133.0" r="6" fill="#2563eb"/>
+<text x="70.0" y="190.0" text-anchor="start" font-family="Arial" font-size="14" fill="#334155">MLP vs CONST_MLP</text>
+<line x1="440.0" y1="185.0" x2="894.4" y2="185.0" stroke="#2563eb" stroke-width="4"/>
+<line x1="440.0" y1="178.0" x2="440.0" y2="192.0" stroke="#2563eb" stroke-width="2"/>
+<line x1="894.4" y1="178.0" x2="894.4" y2="192.0" stroke="#2563eb" stroke-width="2"/>
+<circle cx="648.9" cy="185.0" r="6" fill="#2563eb"/>
+<text x="70.0" y="242.0" text-anchor="start" font-family="Arial" font-size="14" fill="#334155">MLP vs EWMA</text>
+<line x1="407.9" y1="237.0" x2="781.2" y2="237.0" stroke="#2563eb" stroke-width="4"/>
+<line x1="407.9" y1="230.0" x2="407.9" y2="244.0" stroke="#2563eb" stroke-width="2"/>
+<line x1="781.2" y1="230.0" x2="781.2" y2="244.0" stroke="#2563eb" stroke-width="2"/>
+<circle cx="577.5" cy="237.0" r="6" fill="#2563eb"/>
+<text x="70.0" y="294.0" text-anchor="start" font-family="Arial" font-size="14" fill="#334155">EXTRA_TREES vs C</text>
+<line x1="443.0" y1="289.0" x2="831.6" y2="289.0" stroke="#d97706" stroke-width="4"/>
+<line x1="443.0" y1="282.0" x2="443.0" y2="296.0" stroke="#d97706" stroke-width="2"/>
+<line x1="831.6" y1="282.0" x2="831.6" y2="296.0" stroke="#d97706" stroke-width="2"/>
+<circle cx="619.7" cy="289.0" r="6" fill="#d97706"/>
+<text x="70.0" y="346.0" text-anchor="start" font-family="Arial" font-size="14" fill="#334155">EXTRA_TREES vs CONST_ET</text>
+<line x1="424.8" y1="341.0" x2="851.2" y2="341.0" stroke="#d97706" stroke-width="4"/>
+<line x1="424.8" y1="334.0" x2="424.8" y2="348.0" stroke="#d97706" stroke-width="2"/>
+<line x1="851.2" y1="334.0" x2="851.2" y2="348.0" stroke="#d97706" stroke-width="2"/>
+<circle cx="621.1" cy="341.0" r="6" fill="#d97706"/>
+<text x="70.0" y="398.0" text-anchor="start" font-family="Arial" font-size="14" fill="#334155">EXTRA_TREES vs EWMA</text>
+<line x1="427.1" y1="393.0" x2="660.6" y2="393.0" stroke="#d97706" stroke-width="4"/>
+<line x1="427.1" y1="386.0" x2="427.1" y2="400.0" stroke="#d97706" stroke-width="2"/>
+<line x1="660.6" y1="386.0" x2="660.6" y2="400.0" stroke="#d97706" stroke-width="2"/>
+<circle cx="539.9" cy="393.0" r="6" fill="#d97706"/>
+<text x="645.0" y="522.0" text-anchor="middle" font-family="Arial" font-size="14" fill="#334155">All six intervals include zero</text>
+</svg>
