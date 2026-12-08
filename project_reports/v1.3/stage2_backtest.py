@@ -144,12 +144,25 @@ class SmallMLP:
         self.width, self.decay, self.seed = width, decay, seed
 
     @staticmethod
-    def _forward(x, params):
+    def _output(output_pre):
+        return np.logaddexp(0, output_pre)
+
+    @staticmethod
+    def _output_gradient(prediction, target, output_pre):
+        sigmoid = 1 / (1 + np.exp(-np.clip(output_pre, -50, 50)))
+        return ((2 / len(target)) * (prediction - target))[:, None] * sigmoid
+
+    @staticmethod
+    def _validation_loss(prediction, target):
+        return np.mean(np.abs(prediction - target))
+
+    @classmethod
+    def _forward(cls, x, params):
         w1, b1, w2, b2 = params
         hidden_pre = x @ w1 + b1
         hidden = np.maximum(hidden_pre, 0)
         output_pre = hidden @ w2 + b2
-        output = np.logaddexp(0, output_pre)
+        output = cls._output(output_pre)
         return output[:, 0], (hidden_pre, hidden, output_pre)
 
     def fit(self, x, y, x_val, y_val):
@@ -168,8 +181,7 @@ class SmallMLP:
             for ix in np.array_split(rng.permutation(len(x)), max(1, math.ceil(len(x) / 512))):
                 xb, yb = x[ix], y[ix]
                 prediction, (z1, hidden, z2) = self._forward(xb, params)
-                sigmoid = 1 / (1 + np.exp(-np.clip(z2, -50, 50)))
-                g2 = ((2 / len(ix)) * (prediction - yb))[:, None] * sigmoid
+                g2 = self._output_gradient(prediction, yb, z2)
                 grads = [
                     xb.T @ ((g2 @ params[2].T) * (z1 > 0)) + self.decay * params[0],
                     ((g2 @ params[2].T) * (z1 > 0)).sum(axis=0),
@@ -183,7 +195,7 @@ class SmallMLP:
                     mhat = mom1[j] / (1 - 0.9**step)
                     vhat = mom2[j] / (1 - 0.999**step)
                     params[j] -= 0.001 * mhat / (np.sqrt(vhat) + 1e-8)
-            val = np.mean(np.abs(self._forward(x_val, params)[0] - y_val))
+            val = self._validation_loss(self._forward(x_val, params)[0], y_val)
             if val < best_loss - 1e-6:
                 best_loss, best, patience = val, [p.copy() for p in params], 0
             else:
@@ -191,12 +203,16 @@ class SmallMLP:
                 if patience >= 20:
                     break
         self.params = best
-        self.validation_mae = float(best_loss)
+        self.validation_score = float(best_loss)
         self.epochs = epoch + 1
         return self
 
     def predict(self, x):
         return self._forward(x, self.params)[0]
+
+    @property
+    def validation_mae(self):
+        return self.validation_score
 
 
 def flat_rows(data, decision_mask):

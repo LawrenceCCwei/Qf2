@@ -1,0 +1,865 @@
+scenario,sample,strategy,date,net_pnl
+"Three markets, 10%",own_es95_tail,EWMA,2024-04-30,-19720.000610351562
+"Three markets, 10%",own_es95_tail,EWMA,2024-07-19,-17565.05279159546
+"Three markets, 10%",own_es95_tail,EWMA,2024-12-18,-16789.9951171875
+"Three markets, 10%",own_es95_tail,EWMA,2026-11-02,-15320.00732421875
+"Three markets, 10%",own_es95_tail,EWMA,2025-10-23,-13190.898662567139
+"Three markets, 10%",own_es95_tail,EWMA,2024-07-24,-13003.807510375977
+"Three markets, 10%",own_es95_tail,EWMA,2024-08-05,-13000.152946777343
+"Three markets, 10%",own_es95_tail,EWMA,2024-04-17,-12945.042114257812
+"Three markets, 10%",own_es95_tail,EWMA,2024-01-31,-12160.009765625
+"Three markets, 10%",own_es95_tail,EWMA,2026-03-10,-11319.999694824219
+"Three markets, 10%",own_es95_tail,EWMA,2025-09-24,-11292.47439956665
+"Three markets, 10%",own_es95_tail,EWMA,2025-04-17,-10639.996337890625
+"Three markets, 10%",own_es95_tail,EWMA,2024-07-25,-10439.9951171875
+"Three markets, 10%",own_es95_tail,EWMA,2025-08-11,-10296.987781524658
+"Three markets, 10%",own_es95_tail,EWMA,2024-04-22,-10268.529296875
+"Three markets, 10%",own_es95_tail,EWMA,2025-10-10,-10015.00961303711
+"Three markets, 10%",own_es95_tail,EWMA,2024-05-01,-9985.031384277343
+"Three markets, 10%",own_es95_tail,EWMA,2025-06-13,-9880.0048828125
+"Three markets, 10%",own_es95_tail,EWMA,2024-05-23,-9518.420963287354
+"Three markets, 10%",own_es95_tail,EWMA,2025-06-11,-9509.994506835938
+"Three markets, 10%",own_es95_tail,EWMA,2026-10-21,-9279.998779296875
+"Three markets, 10%",own_es95_tail,EWMA,2024-10-03,-9100.816828155517
+"Three markets, 10%",own_es95_tail,EWMA,2024-11-15,-8959.980163574219
+"Three markets, 10%",own_es95_tail,EWMA,2026-01-08,-8849.983215332031
+"Three markets, 10%",own_es95_tail,EWMA,2024-07-17,-8620.02197265625
+"Three markets, 10%",own_es95_tail,EWMA,2024-05-22,-8620.00732421875
+"Three markets, 10%",own_es95_tail,EWMA,2024-06-21,-8419.208068847656
+"Three markets, 10%",own_es95_tail,EWMA,2024-02-13,-8345.0048828125
+"Three markets, 10%",own_es95_tail,EWMA,2026-11-04,-8014.053592681885
+"Three markets, 10%",own_es95_tail,EWMA,2024-11-11,-7980.009765625
+"Three markets, 10%",own_es95_tail,EWMA,2025-05-06,-7839.996337890625
+"Three markets, 10%",own_es95_tail,EWMA,2024-05-30,-7753.958969116211
+"Three markets, 10%",own_es95_tail,EWMA,2024-08-02,-7649.999084472656
+"Three markets, 10%",own_es95_tail,EWMA,2024-12-12,-7575.0048828125
+"Three markets, 10%",own_es95_tail,EWMA,2024-11-06,-7339.990234375
+"Three markets, 10%",own_es95_tail,EWMA,2024-06-07,-7077.755233764648
+"Three markets, 10%",own_es95_tail,Historical Q95,2025-10-23,-16480.899578094482
+"Three markets, 10%",own_es95_tail,Historical Q95,2026-11-04,-15939.987182617188
+"Three markets, 10%",own_es95_tail,Historical Q95,2024-12-18,-15920.0
+"Three markets, 10%",own_es95_tail,Historical Q95,2026-11-02,-15320.00732421875
+"Three markets, 10%",own_es95_tail,Historical Q95,2024-01-31,-13850.0
+"Three markets, 10%",own_es95_tail,Historical Q95,2024-07-24,-13843.797744750977
+"Three markets, 10%",own_es95_tail,Historical Q95,2025-09-24,-12872.472415924072
+"Three markets, 10%",own_es95_tail,Historical Q95,2025-02-27,-12165.201244354248
+"Three markets, 10%",own_es95_tail,Historical Q95,2026-03-10,-11319.999694824219
+"Three markets, 10%",own_es95_tail,Historical Q95,2025-04-17,-10672.336338043213
+"Three markets, 10%",own_es95_tail,Historical Q95,2025-08-11,-10345.005798339844
+"Three markets, 10%",own_es95_tail,Historical Q95,2024-07-17,-9920.003662109375
+"Three markets, 10%",own_es95_tail,Historical Q95,2025-06-13,-9880.0048828125
+"Three markets, 10%",own_es95_tail,Historical Q95,2025-06-11,-9544.069507598877
+"Three markets, 10%",own_es95_tail,Historical Q95,2024-11-25,-9369.9951171875
+"Three markets, 10%",own_es95_tail,Historical Q95,2024-07-19,-9342.199881439208
+"Three markets, 10%",own_es95_tail,Historical Q95,2026-10-21,-9279.998779296875
+"Three markets, 10%",own_es95_tail,Historical Q95,2026-01-08,-8849.983215332031
+"Three markets, 10%",own_es95_tail,Historical Q95,2024-05-23,-8818.424015045166
+"Three markets, 10%",own_es95_tail,Historical Q95,2024-07-11,-8681.305728912354
+"Three markets, 10%",own_es95_tail,Historical Q95,2025-11-04,-8600.008544921875
+"Three markets, 10%",own_es95_tail,Historical Q95,2024-02-13,-8345.0048828125
+"Three markets, 10%",own_es95_tail,Historical Q95,2024-04-17,-8335.029296875
+"Three markets, 10%",own_es95_tail,Historical Q95,2025-01-27,-8100.0
+"Three markets, 10%",own_es95_tail,Historical Q95,2025-12-22,-8099.9908447265625
+"Three markets, 10%",own_es95_tail,Historical Q95,2025-12-29,-8040.000915527344
+"Three markets, 10%",own_es95_tail,Historical Q95,2024-05-01,-7923.873344726562
+"Three markets, 10%",own_es95_tail,Historical Q95,2025-02-14,-7875.35412979126
+"Three markets, 10%",own_es95_tail,Historical Q95,2025-10-30,-7865.000457763672
+"Three markets, 10%",own_es95_tail,Historical Q95,2025-05-06,-7839.996337890625
+"Three markets, 10%",own_es95_tail,Historical Q95,2024-11-11,-7710.009765625
+"Three markets, 10%",own_es95_tail,Historical Q95,2025-01-13,-7453.320473480225
+"Three markets, 10%",own_es95_tail,Historical Q95,2025-05-08,-7360.0006103515625
+"Three markets, 10%",own_es95_tail,Historical Q95,2024-11-06,-7339.990234375
+"Three markets, 10%",own_es95_tail,Historical Q95,2025-02-28,-7154.875118255615
+"Three markets, 10%",own_es95_tail,Historical Q95,2024-04-30,-7055.711279296875
+"Three markets, 10%",own_es95_tail,ML Q95,2026-11-04,-15939.987182617188
+"Three markets, 10%",own_es95_tail,ML Q95,2026-11-02,-15320.00732421875
+"Three markets, 10%",own_es95_tail,ML Q95,2025-09-24,-12872.472415924072
+"Three markets, 10%",own_es95_tail,ML Q95,2025-02-27,-12165.201244354248
+"Three markets, 10%",own_es95_tail,ML Q95,2026-03-10,-11319.999694824219
+"Three markets, 10%",own_es95_tail,ML Q95,2025-04-17,-10639.996337890625
+"Three markets, 10%",own_es95_tail,ML Q95,2025-08-11,-10345.005798339844
+"Three markets, 10%",own_es95_tail,ML Q95,2024-07-17,-9920.003662109375
+"Three markets, 10%",own_es95_tail,ML Q95,2025-06-13,-9880.0048828125
+"Three markets, 10%",own_es95_tail,ML Q95,2025-06-11,-9509.994506835938
+"Three markets, 10%",own_es95_tail,ML Q95,2024-11-25,-9369.9951171875
+"Three markets, 10%",own_es95_tail,ML Q95,2026-10-21,-9279.998779296875
+"Three markets, 10%",own_es95_tail,ML Q95,2025-10-23,-9148.43866256714
+"Three markets, 10%",own_es95_tail,ML Q95,2025-11-04,-9090.006408691406
+"Three markets, 10%",own_es95_tail,ML Q95,2026-01-08,-8849.983215332031
+"Three markets, 10%",own_es95_tail,ML Q95,2024-05-23,-8818.424015045166
+"Three markets, 10%",own_es95_tail,ML Q95,2024-07-11,-8681.305728912354
+"Three markets, 10%",own_es95_tail,ML Q95,2024-02-13,-8345.0048828125
+"Three markets, 10%",own_es95_tail,ML Q95,2025-12-22,-8099.9908447265625
+"Three markets, 10%",own_es95_tail,ML Q95,2025-12-29,-8040.000915527344
+"Three markets, 10%",own_es95_tail,ML Q95,2025-10-30,-7865.000457763672
+"Three markets, 10%",own_es95_tail,ML Q95,2025-05-06,-7839.996337890625
+"Three markets, 10%",own_es95_tail,ML Q95,2024-11-11,-7710.009765625
+"Three markets, 10%",own_es95_tail,ML Q95,2025-01-13,-7413.910473632813
+"Three markets, 10%",own_es95_tail,ML Q95,2025-02-28,-7154.875118255615
+"Three markets, 10%",own_es95_tail,ML Q95,2024-11-06,-7075.839813232422
+"Three markets, 10%",own_es95_tail,ML Q95,2024-01-31,-7027.419995117188
+"Three markets, 10%",own_es95_tail,ML Q95,2025-03-31,-6970.008850097656
+"Three markets, 10%",own_es95_tail,ML Q95,2024-05-22,-6930.0048828125
+"Three markets, 10%",own_es95_tail,ML Q95,2025-06-02,-6919.9981689453125
+"Three markets, 10%",own_es95_tail,ML Q95,2024-04-30,-6879.998779296875
+"Three markets, 10%",own_es95_tail,ML Q95,2026-01-23,-6839.996337890625
+"Three markets, 10%",own_es95_tail,ML Q95,2026-01-09,-6829.563051223755
+"Three markets, 10%",own_es95_tail,ML Q95,2024-04-22,-6740.0146484375
+"Three markets, 10%",own_es95_tail,ML Q95,2024-05-30,-6721.099386596679
+"Three markets, 10%",own_es95_tail,ML Q95,2026-01-29,-6662.707252502441
+"Three markets, 10%",own_es95_tail,GARCH Q95,2026-11-04,-15939.987182617188
+"Three markets, 10%",own_es95_tail,GARCH Q95,2026-11-02,-15320.00732421875
+"Three markets, 10%",own_es95_tail,GARCH Q95,2024-01-31,-13850.0
+"Three markets, 10%",own_es95_tail,GARCH Q95,2025-05-01,-12780.022430419922
+"Three markets, 10%",own_es95_tail,GARCH Q95,2026-03-10,-11319.999694824219
+"Three markets, 10%",own_es95_tail,GARCH Q95,2025-09-24,-11292.47439956665
+"Three markets, 10%",own_es95_tail,GARCH Q95,2025-04-17,-10639.996337890625
+"Three markets, 10%",own_es95_tail,GARCH Q95,2025-08-11,-10265.007781982422
+"Three markets, 10%",own_es95_tail,GARCH Q95,2025-10-10,-10015.00961303711
+"Three markets, 10%",own_es95_tail,GARCH Q95,2024-07-17,-9920.003662109375
+"Three markets, 10%",own_es95_tail,GARCH Q95,2025-10-23,-9900.897747039795
+"Three markets, 10%",own_es95_tail,GARCH Q95,2025-06-13,-9880.0048828125
+"Three markets, 10%",own_es95_tail,GARCH Q95,2024-11-25,-9369.9951171875
+"Three markets, 10%",own_es95_tail,GARCH Q95,2026-10-21,-9279.998779296875
+"Three markets, 10%",own_es95_tail,GARCH Q95,2026-01-08,-8849.983215332031
+"Three markets, 10%",own_es95_tail,GARCH Q95,2024-05-23,-8818.424015045166
+"Three markets, 10%",own_es95_tail,GARCH Q95,2024-07-11,-8681.305728912354
+"Three markets, 10%",own_es95_tail,GARCH Q95,2025-04-07,-8638.63819580078
+"Three markets, 10%",own_es95_tail,GARCH Q95,2024-02-13,-8345.0048828125
+"Three markets, 10%",own_es95_tail,GARCH Q95,2024-04-17,-8335.029296875
+"Three markets, 10%",own_es95_tail,GARCH Q95,2024-05-01,-7923.873344726562
+"Three markets, 10%",own_es95_tail,GARCH Q95,2024-11-11,-7710.009765625
+"Three markets, 10%",own_es95_tail,GARCH Q95,2024-11-06,-7339.990234375
+"Three markets, 10%",own_es95_tail,GARCH Q95,2024-04-30,-7055.711279296875
+"Three markets, 10%",own_es95_tail,GARCH Q95,2025-02-27,-6930.010986328125
+"Three markets, 10%",own_es95_tail,GARCH Q95,2024-05-22,-6930.0048828125
+"Three markets, 10%",own_es95_tail,GARCH Q95,2025-06-02,-6919.9981689453125
+"Three markets, 10%",own_es95_tail,GARCH Q95,2026-01-23,-6839.996337890625
+"Three markets, 10%",own_es95_tail,GARCH Q95,2026-01-09,-6829.563051223755
+"Three markets, 10%",own_es95_tail,GARCH Q95,2024-05-30,-6721.099386596679
+"Three markets, 10%",own_es95_tail,GARCH Q95,2026-01-13,-6600.006103515625
+"Three markets, 10%",own_es95_tail,GARCH Q95,2025-04-23,-6409.989166259766
+"Three markets, 10%",own_es95_tail,GARCH Q95,2025-06-11,-6339.996337890625
+"Three markets, 10%",own_es95_tail,GARCH Q95,2024-10-03,-6270.001220703125
+"Three markets, 10%",own_es95_tail,GARCH Q95,2025-07-29,-5985.804999542236
+"Three markets, 10%",own_es95_tail,GARCH Q95,2025-05-06,-5879.997253417969
+"Three markets, 10%",historical_common_stress,EWMA,2024-01-31,-12160.009765625
+"Three markets, 10%",historical_common_stress,EWMA,2024-02-13,-8345.0048828125
+"Three markets, 10%",historical_common_stress,EWMA,2024-04-17,-12945.042114257812
+"Three markets, 10%",historical_common_stress,EWMA,2024-04-30,-19720.000610351562
+"Three markets, 10%",historical_common_stress,EWMA,2024-05-01,-9985.031384277343
+"Three markets, 10%",historical_common_stress,EWMA,2024-05-23,-9518.420963287354
+"Three markets, 10%",historical_common_stress,EWMA,2024-07-11,-3941.306339263916
+"Three markets, 10%",historical_common_stress,EWMA,2024-07-17,-8620.02197265625
+"Three markets, 10%",historical_common_stress,EWMA,2024-07-19,-17565.05279159546
+"Three markets, 10%",historical_common_stress,EWMA,2024-07-24,-13003.807510375977
+"Three markets, 10%",historical_common_stress,EWMA,2024-11-06,-7339.990234375
+"Three markets, 10%",historical_common_stress,EWMA,2024-11-11,-7980.009765625
+"Three markets, 10%",historical_common_stress,EWMA,2024-11-25,-6459.999694824219
+"Three markets, 10%",historical_common_stress,EWMA,2024-12-18,-16789.9951171875
+"Three markets, 10%",historical_common_stress,EWMA,2025-01-13,-3679.400234222412
+"Three markets, 10%",historical_common_stress,EWMA,2025-01-27,-4050.0
+"Three markets, 10%",historical_common_stress,EWMA,2025-02-14,-3955.3620643615723
+"Three markets, 10%",historical_common_stress,EWMA,2025-02-27,-6965.185985565186
+"Three markets, 10%",historical_common_stress,EWMA,2025-02-28,-3004.8812217712402
+"Three markets, 10%",historical_common_stress,EWMA,2025-04-17,-10639.996337890625
+"Three markets, 10%",historical_common_stress,EWMA,2025-05-06,-7839.996337890625
+"Three markets, 10%",historical_common_stress,EWMA,2025-05-08,-5520.000457763672
+"Three markets, 10%",historical_common_stress,EWMA,2025-06-11,-9509.994506835938
+"Three markets, 10%",historical_common_stress,EWMA,2025-06-13,-9880.0048828125
+"Three markets, 10%",historical_common_stress,EWMA,2025-08-11,-10296.987781524658
+"Three markets, 10%",historical_common_stress,EWMA,2025-09-24,-11292.47439956665
+"Three markets, 10%",historical_common_stress,EWMA,2025-10-23,-13190.898662567139
+"Three markets, 10%",historical_common_stress,EWMA,2025-10-30,-180.00030517578125
+"Three markets, 10%",historical_common_stress,EWMA,2025-11-04,1469.9935913085938
+"Three markets, 10%",historical_common_stress,EWMA,2025-12-22,-6749.992370605469
+"Three markets, 10%",historical_common_stress,EWMA,2025-12-29,-6700.000762939453
+"Three markets, 10%",historical_common_stress,EWMA,2026-01-08,-8849.983215332031
+"Three markets, 10%",historical_common_stress,EWMA,2026-03-10,-11319.999694824219
+"Three markets, 10%",historical_common_stress,EWMA,2026-10-21,-9279.998779296875
+"Three markets, 10%",historical_common_stress,EWMA,2026-11-02,-15320.00732421875
+"Three markets, 10%",historical_common_stress,EWMA,2026-11-04,-8014.053592681885
+"Three markets, 10%",historical_common_stress,Historical Q95,2024-01-31,-13850.0
+"Three markets, 10%",historical_common_stress,Historical Q95,2024-02-13,-8345.0048828125
+"Three markets, 10%",historical_common_stress,Historical Q95,2024-04-17,-8335.029296875
+"Three markets, 10%",historical_common_stress,Historical Q95,2024-04-30,-7055.711279296875
+"Three markets, 10%",historical_common_stress,Historical Q95,2024-05-01,-7923.873344726562
+"Three markets, 10%",historical_common_stress,Historical Q95,2024-05-23,-8818.424015045166
+"Three markets, 10%",historical_common_stress,Historical Q95,2024-07-11,-8681.305728912354
+"Three markets, 10%",historical_common_stress,Historical Q95,2024-07-17,-9920.003662109375
+"Three markets, 10%",historical_common_stress,Historical Q95,2024-07-19,-9342.199881439208
+"Three markets, 10%",historical_common_stress,Historical Q95,2024-07-24,-13843.797744750977
+"Three markets, 10%",historical_common_stress,Historical Q95,2024-11-06,-7339.990234375
+"Three markets, 10%",historical_common_stress,Historical Q95,2024-11-11,-7710.009765625
+"Three markets, 10%",historical_common_stress,Historical Q95,2024-11-25,-9369.9951171875
+"Three markets, 10%",historical_common_stress,Historical Q95,2024-12-18,-15920.0
+"Three markets, 10%",historical_common_stress,Historical Q95,2025-01-13,-7453.320473480225
+"Three markets, 10%",historical_common_stress,Historical Q95,2025-01-27,-8100.0
+"Three markets, 10%",historical_common_stress,Historical Q95,2025-02-14,-7875.35412979126
+"Three markets, 10%",historical_common_stress,Historical Q95,2025-02-27,-12165.201244354248
+"Three markets, 10%",historical_common_stress,Historical Q95,2025-02-28,-7154.875118255615
+"Three markets, 10%",historical_common_stress,Historical Q95,2025-04-17,-10672.336338043213
+"Three markets, 10%",historical_common_stress,Historical Q95,2025-05-06,-7839.996337890625
+"Three markets, 10%",historical_common_stress,Historical Q95,2025-05-08,-7360.0006103515625
+"Three markets, 10%",historical_common_stress,Historical Q95,2025-06-11,-9544.069507598877
+"Three markets, 10%",historical_common_stress,Historical Q95,2025-06-13,-9880.0048828125
+"Three markets, 10%",historical_common_stress,Historical Q95,2025-08-11,-10345.005798339844
+"Three markets, 10%",historical_common_stress,Historical Q95,2025-09-24,-12872.472415924072
+"Three markets, 10%",historical_common_stress,Historical Q95,2025-10-23,-16480.899578094482
+"Three markets, 10%",historical_common_stress,Historical Q95,2025-10-30,-7865.000457763672
+"Three markets, 10%",historical_common_stress,Historical Q95,2025-11-04,-8600.008544921875
+"Three markets, 10%",historical_common_stress,Historical Q95,2025-12-22,-8099.9908447265625
+"Three markets, 10%",historical_common_stress,Historical Q95,2025-12-29,-8040.000915527344
+"Three markets, 10%",historical_common_stress,Historical Q95,2026-01-08,-8849.983215332031
+"Three markets, 10%",historical_common_stress,Historical Q95,2026-03-10,-11319.999694824219
+"Three markets, 10%",historical_common_stress,Historical Q95,2026-10-21,-9279.998779296875
+"Three markets, 10%",historical_common_stress,Historical Q95,2026-11-02,-15320.00732421875
+"Three markets, 10%",historical_common_stress,Historical Q95,2026-11-04,-15939.987182617188
+"Three markets, 10%",historical_common_stress,ML Q95,2024-01-31,-7027.419995117188
+"Three markets, 10%",historical_common_stress,ML Q95,2024-02-13,-8345.0048828125
+"Three markets, 10%",historical_common_stress,ML Q95,2024-04-17,-1940.0146484375
+"Three markets, 10%",historical_common_stress,ML Q95,2024-04-30,-6879.998779296875
+"Three markets, 10%",historical_common_stress,ML Q95,2024-05-01,-5089.4908447265625
+"Three markets, 10%",historical_common_stress,ML Q95,2024-05-23,-8818.424015045166
+"Three markets, 10%",historical_common_stress,ML Q95,2024-07-11,-8681.305728912354
+"Three markets, 10%",historical_common_stress,ML Q95,2024-07-17,-9920.003662109375
+"Three markets, 10%",historical_common_stress,ML Q95,2024-07-19,-5420.069881439209
+"Three markets, 10%",historical_common_stress,ML Q95,2024-07-24,591.2022552490234
+"Three markets, 10%",historical_common_stress,ML Q95,2024-11-06,-7075.839813232422
+"Three markets, 10%",historical_common_stress,ML Q95,2024-11-11,-7710.009765625
+"Three markets, 10%",historical_common_stress,ML Q95,2024-11-25,-9369.9951171875
+"Three markets, 10%",historical_common_stress,ML Q95,2024-12-18,-212.1875
+"Three markets, 10%",historical_common_stress,ML Q95,2025-01-13,-7413.910473632813
+"Three markets, 10%",historical_common_stress,ML Q95,2025-01-27,-4186.919995117188
+"Three markets, 10%",historical_common_stress,ML Q95,2025-02-14,-3369.989013671875
+"Three markets, 10%",historical_common_stress,ML Q95,2025-02-27,-12165.201244354248
+"Three markets, 10%",historical_common_stress,ML Q95,2025-02-28,-7154.875118255615
+"Three markets, 10%",historical_common_stress,ML Q95,2025-04-17,-10639.996337890625
+"Three markets, 10%",historical_common_stress,ML Q95,2025-05-06,-7839.996337890625
+"Three markets, 10%",historical_common_stress,ML Q95,2025-05-08,-5549.955457687378
+"Three markets, 10%",historical_common_stress,ML Q95,2025-06-11,-9509.994506835938
+"Three markets, 10%",historical_common_stress,ML Q95,2025-06-13,-9880.0048828125
+"Three markets, 10%",historical_common_stress,ML Q95,2025-08-11,-10345.005798339844
+"Three markets, 10%",historical_common_stress,ML Q95,2025-09-24,-12872.472415924072
+"Three markets, 10%",historical_common_stress,ML Q95,2025-10-23,-9148.43866256714
+"Three markets, 10%",historical_common_stress,ML Q95,2025-10-30,-7865.000457763672
+"Three markets, 10%",historical_common_stress,ML Q95,2025-11-04,-9090.006408691406
+"Three markets, 10%",historical_common_stress,ML Q95,2025-12-22,-8099.9908447265625
+"Three markets, 10%",historical_common_stress,ML Q95,2025-12-29,-8040.000915527344
+"Three markets, 10%",historical_common_stress,ML Q95,2026-01-08,-8849.983215332031
+"Three markets, 10%",historical_common_stress,ML Q95,2026-03-10,-11319.999694824219
+"Three markets, 10%",historical_common_stress,ML Q95,2026-10-21,-9279.998779296875
+"Three markets, 10%",historical_common_stress,ML Q95,2026-11-02,-15320.00732421875
+"Three markets, 10%",historical_common_stress,ML Q95,2026-11-04,-15939.987182617188
+"Three markets, 10%",historical_common_stress,GARCH Q95,2024-01-31,-13850.0
+"Three markets, 10%",historical_common_stress,GARCH Q95,2024-02-13,-8345.0048828125
+"Three markets, 10%",historical_common_stress,GARCH Q95,2024-04-17,-8335.029296875
+"Three markets, 10%",historical_common_stress,GARCH Q95,2024-04-30,-7055.711279296875
+"Three markets, 10%",historical_common_stress,GARCH Q95,2024-05-01,-7923.873344726562
+"Three markets, 10%",historical_common_stress,GARCH Q95,2024-05-23,-8818.424015045166
+"Three markets, 10%",historical_common_stress,GARCH Q95,2024-07-11,-8681.305728912354
+"Three markets, 10%",historical_common_stress,GARCH Q95,2024-07-17,-9920.003662109375
+"Three markets, 10%",historical_common_stress,GARCH Q95,2024-07-19,-5420.069881439209
+"Three markets, 10%",historical_common_stress,GARCH Q95,2024-07-24,399.1697552490234
+"Three markets, 10%",historical_common_stress,GARCH Q95,2024-11-06,-7339.990234375
+"Three markets, 10%",historical_common_stress,GARCH Q95,2024-11-11,-7710.009765625
+"Three markets, 10%",historical_common_stress,GARCH Q95,2024-11-25,-9369.9951171875
+"Three markets, 10%",historical_common_stress,GARCH Q95,2024-12-18,0.0
+"Three markets, 10%",historical_common_stress,GARCH Q95,2025-01-13,-3679.400234222412
+"Three markets, 10%",historical_common_stress,GARCH Q95,2025-01-27,-4050.0
+"Three markets, 10%",historical_common_stress,GARCH Q95,2025-02-14,-3919.9920654296875
+"Three markets, 10%",historical_common_stress,GARCH Q95,2025-02-27,-6930.010986328125
+"Three markets, 10%",historical_common_stress,GARCH Q95,2025-02-28,-3559.99755859375
+"Three markets, 10%",historical_common_stress,GARCH Q95,2025-04-17,-10639.996337890625
+"Three markets, 10%",historical_common_stress,GARCH Q95,2025-05-06,-5879.997253417969
+"Three markets, 10%",historical_common_stress,GARCH Q95,2025-05-08,-5520.000457763672
+"Three markets, 10%",historical_common_stress,GARCH Q95,2025-06-11,-6339.996337890625
+"Three markets, 10%",historical_common_stress,GARCH Q95,2025-06-13,-9880.0048828125
+"Three markets, 10%",historical_common_stress,GARCH Q95,2025-08-11,-10265.007781982422
+"Three markets, 10%",historical_common_stress,GARCH Q95,2025-09-24,-11292.47439956665
+"Three markets, 10%",historical_common_stress,GARCH Q95,2025-10-23,-9900.897747039795
+"Three markets, 10%",historical_common_stress,GARCH Q95,2025-10-30,-180.00030517578125
+"Three markets, 10%",historical_common_stress,GARCH Q95,2025-11-04,979.9957275390625
+"Three markets, 10%",historical_common_stress,GARCH Q95,2025-12-22,-5399.993896484375
+"Three markets, 10%",historical_common_stress,GARCH Q95,2025-12-29,-5360.0006103515625
+"Three markets, 10%",historical_common_stress,GARCH Q95,2026-01-08,-8849.983215332031
+"Three markets, 10%",historical_common_stress,GARCH Q95,2026-03-10,-11319.999694824219
+"Three markets, 10%",historical_common_stress,GARCH Q95,2026-10-21,-9279.998779296875
+"Three markets, 10%",historical_common_stress,GARCH Q95,2026-11-02,-15320.00732421875
+"Three markets, 10%",historical_common_stress,GARCH Q95,2026-11-04,-15939.987182617188
+"Three markets, uncapped",own_es95_tail,EWMA,2024-10-31,-21210.001525878906
+"Three markets, uncapped",own_es95_tail,EWMA,2024-04-30,-19720.000610351562
+"Three markets, uncapped",own_es95_tail,EWMA,2024-07-19,-17565.05279159546
+"Three markets, uncapped",own_es95_tail,EWMA,2024-12-18,-16789.9951171875
+"Three markets, uncapped",own_es95_tail,EWMA,2024-02-13,-16690.009765625
+"Three markets, uncapped",own_es95_tail,EWMA,2026-11-02,-15320.00732421875
+"Three markets, uncapped",own_es95_tail,EWMA,2025-10-23,-13190.898662567139
+"Three markets, uncapped",own_es95_tail,EWMA,2024-07-24,-13003.807510375977
+"Three markets, uncapped",own_es95_tail,EWMA,2024-08-05,-13000.152946777343
+"Three markets, uncapped",own_es95_tail,EWMA,2024-04-17,-12945.042114257812
+"Three markets, uncapped",own_es95_tail,EWMA,2024-01-31,-12160.009765625
+"Three markets, uncapped",own_es95_tail,EWMA,2026-03-10,-11319.999694824219
+"Three markets, uncapped",own_es95_tail,EWMA,2025-09-24,-11292.47439956665
+"Three markets, uncapped",own_es95_tail,EWMA,2025-04-17,-10639.996337890625
+"Three markets, uncapped",own_es95_tail,EWMA,2024-07-25,-10439.9951171875
+"Three markets, uncapped",own_es95_tail,EWMA,2025-08-11,-10296.987781524658
+"Three markets, uncapped",own_es95_tail,EWMA,2024-04-22,-10253.774291229249
+"Three markets, uncapped",own_es95_tail,EWMA,2025-10-10,-10015.00961303711
+"Three markets, uncapped",own_es95_tail,EWMA,2024-05-01,-9985.031384277343
+"Three markets, uncapped",own_es95_tail,EWMA,2024-10-23,-9905.414905548096
+"Three markets, uncapped",own_es95_tail,EWMA,2025-06-13,-9880.0048828125
+"Three markets, uncapped",own_es95_tail,EWMA,2024-04-04,-9680.011901855469
+"Three markets, uncapped",own_es95_tail,EWMA,2024-05-23,-9518.420963287354
+"Three markets, uncapped",own_es95_tail,EWMA,2025-06-11,-9509.994506835938
+"Three markets, uncapped",own_es95_tail,EWMA,2026-10-21,-9279.998779296875
+"Three markets, uncapped",own_es95_tail,EWMA,2024-10-03,-9100.816828155517
+"Three markets, uncapped",own_es95_tail,EWMA,2024-11-15,-8959.980163574219
+"Three markets, uncapped",own_es95_tail,EWMA,2026-01-08,-8849.983215332031
+"Three markets, uncapped",own_es95_tail,EWMA,2024-01-17,-8746.595233154298
+"Three markets, uncapped",own_es95_tail,EWMA,2024-07-17,-8620.02197265625
+"Three markets, uncapped",own_es95_tail,EWMA,2024-05-22,-8620.00732421875
+"Three markets, uncapped",own_es95_tail,EWMA,2024-03-22,-8469.99267578125
+"Three markets, uncapped",own_es95_tail,EWMA,2024-06-21,-8419.208068847656
+"Three markets, uncapped",own_es95_tail,EWMA,2026-11-04,-8014.053592681885
+"Three markets, uncapped",own_es95_tail,EWMA,2024-11-11,-7980.009765625
+"Three markets, uncapped",own_es95_tail,EWMA,2025-05-06,-7839.996337890625
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-10-31,-21210.001525878906
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-04-30,-19720.000610351562
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-07-19,-17565.05279159546
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-12-18,-16789.9951171875
+"Three markets, uncapped",own_es95_tail,Historical Q95,2026-11-04,-15939.987182617188
+"Three markets, uncapped",own_es95_tail,Historical Q95,2026-11-02,-15320.00732421875
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-02-13,-14210.364880371093
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-08-05,-13036.622947998047
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-07-24,-13003.807510375977
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-04-17,-12945.042114257812
+"Three markets, uncapped",own_es95_tail,Historical Q95,2026-03-10,-11319.999694824219
+"Three markets, uncapped",own_es95_tail,Historical Q95,2025-09-24,-11292.47439956665
+"Three markets, uncapped",own_es95_tail,Historical Q95,2025-04-17,-10639.996337890625
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-07-25,-10439.9951171875
+"Three markets, uncapped",own_es95_tail,Historical Q95,2025-02-27,-10435.205516815186
+"Three markets, uncapped",own_es95_tail,Historical Q95,2025-08-11,-10296.987781524658
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-01-31,-10227.933544158936
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-04-22,-10136.45429611206
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-05-01,-9985.031384277343
+"Three markets, uncapped",own_es95_tail,Historical Q95,2025-10-23,-9900.897747039795
+"Three markets, uncapped",own_es95_tail,Historical Q95,2025-06-13,-9880.0048828125
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-10-23,-9870.029907226562
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-05-23,-9518.420963287354
+"Three markets, uncapped",own_es95_tail,Historical Q95,2025-06-11,-9509.994506835938
+"Three markets, uncapped",own_es95_tail,Historical Q95,2026-10-21,-9279.998779296875
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-11-15,-8959.980163574219
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-10-03,-8930.001831054688
+"Three markets, uncapped",own_es95_tail,Historical Q95,2026-01-08,-8849.983215332031
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-07-17,-8620.02197265625
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-05-22,-8620.00732421875
+"Three markets, uncapped",own_es95_tail,Historical Q95,2025-02-14,-8570.392179107666
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-06-21,-8419.208068847656
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-11-11,-7980.009765625
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-05-30,-7753.958969116211
+"Three markets, uncapped",own_es95_tail,Historical Q95,2025-02-28,-7744.87145614624
+"Three markets, uncapped",own_es95_tail,Historical Q95,2024-08-02,-7649.999084472656
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-10-31,-21894.633052825928
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-04-30,-19720.000610351562
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-07-19,-17565.05279159546
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-12-18,-16789.9951171875
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-02-13,-16690.009765625
+"Three markets, uncapped",own_es95_tail,ML Q95,2026-11-04,-15939.987182617188
+"Three markets, uncapped",own_es95_tail,ML Q95,2026-11-02,-15320.00732421875
+"Three markets, uncapped",own_es95_tail,ML Q95,2025-05-01,-13971.135021972656
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-07-24,-13003.807510375977
+"Three markets, uncapped",own_es95_tail,ML Q95,2026-03-10,-11361.72469329834
+"Three markets, uncapped",own_es95_tail,ML Q95,2025-09-24,-11292.47439956665
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-04-17,-11005.027465820312
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-07-25,-10439.9951171875
+"Three markets, uncapped",own_es95_tail,ML Q95,2025-08-11,-10265.007781982422
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-01-31,-10227.933544158936
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-04-22,-10136.45429611206
+"Three markets, uncapped",own_es95_tail,ML Q95,2025-10-10,-10015.00961303711
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-05-01,-9985.031384277343
+"Three markets, uncapped",own_es95_tail,ML Q95,2025-10-23,-9900.897747039795
+"Three markets, uncapped",own_es95_tail,ML Q95,2025-06-13,-9880.0048828125
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-10-23,-9870.029907226562
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-05-23,-9518.420963287354
+"Three markets, uncapped",own_es95_tail,ML Q95,2025-06-11,-9509.994506835938
+"Three markets, uncapped",own_es95_tail,ML Q95,2026-10-21,-9279.998779296875
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-11-15,-8959.980163574219
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-07-17,-8620.02197265625
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-05-22,-8620.00732421875
+"Three markets, uncapped",own_es95_tail,ML Q95,2025-04-17,-8429.997253417969
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-06-21,-8419.208068847656
+"Three markets, uncapped",own_es95_tail,ML Q95,2025-12-29,-8069.040916442871
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-11-11,-7922.187265625
+"Three markets, uncapped",own_es95_tail,ML Q95,2025-05-06,-7839.996337890625
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-08-02,-7835.561584472656
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-05-30,-7753.958969116211
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-12-12,-7575.0048828125
+"Three markets, uncapped",own_es95_tail,ML Q95,2024-02-16,-7130.808544921875
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-10-31,-21894.633052825928
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-04-30,-19720.000610351562
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-07-19,-17565.05279159546
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-12-18,-16789.9951171875
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2026-11-04,-15939.987182617188
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2026-11-02,-15320.00732421875
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-02-13,-14110.0048828125
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2025-05-01,-13810.025024414062
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2025-10-23,-13160.003662109375
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-04-17,-13064.462109375
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-08-05,-13036.622947998047
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-07-24,-13003.807510375977
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2026-03-10,-11319.999694824219
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2025-09-24,-11292.47439956665
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2025-04-17,-10639.996337890625
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-07-25,-10439.9951171875
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2025-08-11,-10265.007781982422
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-01-31,-10227.933544158936
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-04-22,-10136.45429611206
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2025-10-10,-10015.00961303711
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-05-01,-9985.031384277343
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2025-06-13,-9880.0048828125
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-10-03,-9880.001831054688
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-10-23,-9870.029907226562
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-05-23,-9518.420963287354
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2025-06-11,-9509.994506835938
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2026-10-21,-9279.998779296875
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-11-15,-8959.980163574219
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2026-01-08,-8849.983215332031
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-07-17,-8620.02197265625
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-05-22,-8620.00732421875
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2025-04-07,-8489.958190917969
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-06-21,-8419.208068847656
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-11-11,-7922.187265625
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-05-30,-7753.958969116211
+"Three markets, uncapped",own_es95_tail,GARCH Q95,2024-08-02,-7649.999084472656
+"Three markets, uncapped",historical_common_stress,EWMA,2024-01-31,-12160.009765625
+"Three markets, uncapped",historical_common_stress,EWMA,2024-02-13,-16690.009765625
+"Three markets, uncapped",historical_common_stress,EWMA,2024-04-17,-12945.042114257812
+"Three markets, uncapped",historical_common_stress,EWMA,2024-04-22,-10253.774291229249
+"Three markets, uncapped",historical_common_stress,EWMA,2024-04-30,-19720.000610351562
+"Three markets, uncapped",historical_common_stress,EWMA,2024-05-01,-9985.031384277343
+"Three markets, uncapped",historical_common_stress,EWMA,2024-05-22,-8620.00732421875
+"Three markets, uncapped",historical_common_stress,EWMA,2024-05-23,-9518.420963287354
+"Three markets, uncapped",historical_common_stress,EWMA,2024-05-30,-7753.958969116211
+"Three markets, uncapped",historical_common_stress,EWMA,2024-06-21,-8419.208068847656
+"Three markets, uncapped",historical_common_stress,EWMA,2024-07-17,-8620.02197265625
+"Three markets, uncapped",historical_common_stress,EWMA,2024-07-19,-17565.05279159546
+"Three markets, uncapped",historical_common_stress,EWMA,2024-07-24,-13003.807510375977
+"Three markets, uncapped",historical_common_stress,EWMA,2024-07-25,-10439.9951171875
+"Three markets, uncapped",historical_common_stress,EWMA,2024-08-02,-7649.999084472656
+"Three markets, uncapped",historical_common_stress,EWMA,2024-08-05,-13000.152946777343
+"Three markets, uncapped",historical_common_stress,EWMA,2024-10-03,-9100.816828155517
+"Three markets, uncapped",historical_common_stress,EWMA,2024-10-23,-9905.414905548096
+"Three markets, uncapped",historical_common_stress,EWMA,2024-10-31,-21210.001525878906
+"Three markets, uncapped",historical_common_stress,EWMA,2024-11-11,-7980.009765625
+"Three markets, uncapped",historical_common_stress,EWMA,2024-11-15,-8959.980163574219
+"Three markets, uncapped",historical_common_stress,EWMA,2024-12-18,-16789.9951171875
+"Three markets, uncapped",historical_common_stress,EWMA,2025-02-14,-3955.3620643615723
+"Three markets, uncapped",historical_common_stress,EWMA,2025-02-27,-6965.185985565186
+"Three markets, uncapped",historical_common_stress,EWMA,2025-02-28,-3004.8812217712402
+"Three markets, uncapped",historical_common_stress,EWMA,2025-04-17,-10639.996337890625
+"Three markets, uncapped",historical_common_stress,EWMA,2025-06-11,-9509.994506835938
+"Three markets, uncapped",historical_common_stress,EWMA,2025-06-13,-9880.0048828125
+"Three markets, uncapped",historical_common_stress,EWMA,2025-08-11,-10296.987781524658
+"Three markets, uncapped",historical_common_stress,EWMA,2025-09-24,-11292.47439956665
+"Three markets, uncapped",historical_common_stress,EWMA,2025-10-23,-13190.898662567139
+"Three markets, uncapped",historical_common_stress,EWMA,2026-01-08,-8849.983215332031
+"Three markets, uncapped",historical_common_stress,EWMA,2026-03-10,-11319.999694824219
+"Three markets, uncapped",historical_common_stress,EWMA,2026-10-21,-9279.998779296875
+"Three markets, uncapped",historical_common_stress,EWMA,2026-11-02,-15320.00732421875
+"Three markets, uncapped",historical_common_stress,EWMA,2026-11-04,-8014.053592681885
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-01-31,-10227.933544158936
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-02-13,-14210.364880371093
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-04-17,-12945.042114257812
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-04-22,-10136.45429611206
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-04-30,-19720.000610351562
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-05-01,-9985.031384277343
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-05-22,-8620.00732421875
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-05-23,-9518.420963287354
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-05-30,-7753.958969116211
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-06-21,-8419.208068847656
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-07-17,-8620.02197265625
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-07-19,-17565.05279159546
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-07-24,-13003.807510375977
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-07-25,-10439.9951171875
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-08-02,-7649.999084472656
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-08-05,-13036.622947998047
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-10-03,-8930.001831054688
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-10-23,-9870.029907226562
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-10-31,-21210.001525878906
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-11-11,-7980.009765625
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-11-15,-8959.980163574219
+"Three markets, uncapped",historical_common_stress,Historical Q95,2024-12-18,-16789.9951171875
+"Three markets, uncapped",historical_common_stress,Historical Q95,2025-02-14,-8570.392179107666
+"Three markets, uncapped",historical_common_stress,Historical Q95,2025-02-27,-10435.205516815186
+"Three markets, uncapped",historical_common_stress,Historical Q95,2025-02-28,-7744.87145614624
+"Three markets, uncapped",historical_common_stress,Historical Q95,2025-04-17,-10639.996337890625
+"Three markets, uncapped",historical_common_stress,Historical Q95,2025-06-11,-9509.994506835938
+"Three markets, uncapped",historical_common_stress,Historical Q95,2025-06-13,-9880.0048828125
+"Three markets, uncapped",historical_common_stress,Historical Q95,2025-08-11,-10296.987781524658
+"Three markets, uncapped",historical_common_stress,Historical Q95,2025-09-24,-11292.47439956665
+"Three markets, uncapped",historical_common_stress,Historical Q95,2025-10-23,-9900.897747039795
+"Three markets, uncapped",historical_common_stress,Historical Q95,2026-01-08,-8849.983215332031
+"Three markets, uncapped",historical_common_stress,Historical Q95,2026-03-10,-11319.999694824219
+"Three markets, uncapped",historical_common_stress,Historical Q95,2026-10-21,-9279.998779296875
+"Three markets, uncapped",historical_common_stress,Historical Q95,2026-11-02,-15320.00732421875
+"Three markets, uncapped",historical_common_stress,Historical Q95,2026-11-04,-15939.987182617188
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-01-31,-10227.933544158936
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-02-13,-16690.009765625
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-04-17,-11005.027465820312
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-04-22,-10136.45429611206
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-04-30,-19720.000610351562
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-05-01,-9985.031384277343
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-05-22,-8620.00732421875
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-05-23,-9518.420963287354
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-05-30,-7753.958969116211
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-06-21,-8419.208068847656
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-07-17,-8620.02197265625
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-07-19,-17565.05279159546
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-07-24,-13003.807510375977
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-07-25,-10439.9951171875
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-08-02,-7835.561584472656
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-08-05,-1996.4904479980469
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-10-03,-6306.856220245361
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-10-23,-9870.029907226562
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-10-31,-21894.633052825928
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-11-11,-7922.187265625
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-11-15,-8959.980163574219
+"Three markets, uncapped",historical_common_stress,ML Q95,2024-12-18,-16789.9951171875
+"Three markets, uncapped",historical_common_stress,ML Q95,2025-02-14,-3955.3620643615723
+"Three markets, uncapped",historical_common_stress,ML Q95,2025-02-27,-6965.185985565186
+"Three markets, uncapped",historical_common_stress,ML Q95,2025-02-28,-2970.001220703125
+"Three markets, uncapped",historical_common_stress,ML Q95,2025-04-17,-8429.997253417969
+"Three markets, uncapped",historical_common_stress,ML Q95,2025-06-11,-9509.994506835938
+"Three markets, uncapped",historical_common_stress,ML Q95,2025-06-13,-9880.0048828125
+"Three markets, uncapped",historical_common_stress,ML Q95,2025-08-11,-10265.007781982422
+"Three markets, uncapped",historical_common_stress,ML Q95,2025-09-24,-11292.47439956665
+"Three markets, uncapped",historical_common_stress,ML Q95,2025-10-23,-9900.897747039795
+"Three markets, uncapped",historical_common_stress,ML Q95,2026-01-08,-7079.986572265625
+"Three markets, uncapped",historical_common_stress,ML Q95,2026-03-10,-11361.72469329834
+"Three markets, uncapped",historical_common_stress,ML Q95,2026-10-21,-9279.998779296875
+"Three markets, uncapped",historical_common_stress,ML Q95,2026-11-02,-15320.00732421875
+"Three markets, uncapped",historical_common_stress,ML Q95,2026-11-04,-15939.987182617188
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-01-31,-10227.933544158936
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-02-13,-14110.0048828125
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-04-17,-13064.462109375
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-04-22,-10136.45429611206
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-04-30,-19720.000610351562
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-05-01,-9985.031384277343
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-05-22,-8620.00732421875
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-05-23,-9518.420963287354
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-05-30,-7753.958969116211
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-06-21,-8419.208068847656
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-07-17,-8620.02197265625
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-07-19,-17565.05279159546
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-07-24,-13003.807510375977
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-07-25,-10439.9951171875
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-08-02,-7649.999084472656
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-08-05,-13036.622947998047
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-10-03,-9880.001831054688
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-10-23,-9870.029907226562
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-10-31,-21894.633052825928
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-11-11,-7922.187265625
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-11-15,-8959.980163574219
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2024-12-18,-16789.9951171875
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2025-02-14,-3919.9920654296875
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2025-02-27,-6930.010986328125
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2025-02-28,-3559.99755859375
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2025-04-17,-10639.996337890625
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2025-06-11,-9509.994506835938
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2025-06-13,-9880.0048828125
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2025-08-11,-10265.007781982422
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2025-09-24,-11292.47439956665
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2025-10-23,-13160.003662109375
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2026-01-08,-8849.983215332031
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2026-03-10,-11319.999694824219
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2026-10-21,-9279.998779296875
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2026-11-02,-15320.00732421875
+"Three markets, uncapped",historical_common_stress,GARCH Q95,2026-11-04,-15939.987182617188
+"NQ/CL, 10%",own_es95_tail,EWMA,2026-06-05,-29235.0
+"NQ/CL, 10%",own_es95_tail,EWMA,2025-06-13,-19760.009765625
+"NQ/CL, 10%",own_es95_tail,EWMA,2025-10-23,-16480.899578094482
+"NQ/CL, 10%",own_es95_tail,EWMA,2024-12-18,-15920.0
+"NQ/CL, 10%",own_es95_tail,EWMA,2026-11-02,-15320.00732421875
+"NQ/CL, 10%",own_es95_tail,EWMA,2024-07-19,-14485.009765625
+"NQ/CL, 10%",own_es95_tail,EWMA,2024-07-24,-13252.595489501953
+"NQ/CL, 10%",own_es95_tail,EWMA,2025-01-27,-13055.0
+"NQ/CL, 10%",own_es95_tail,EWMA,2025-06-11,-12679.99267578125
+"NQ/CL, 10%",own_es95_tail,EWMA,2024-08-07,-12370.025634765625
+"NQ/CL, 10%",own_es95_tail,EWMA,2024-01-31,-11917.923778533936
+"NQ/CL, 10%",own_es95_tail,EWMA,2024-10-31,-11560.003051757812
+"NQ/CL, 10%",own_es95_tail,EWMA,2024-02-13,-11530.0
+"NQ/CL, 10%",own_es95_tail,EWMA,2026-03-26,-11470.0
+"NQ/CL, 10%",own_es95_tail,EWMA,2026-02-03,-11456.124084014893
+"NQ/CL, 10%",own_es95_tail,EWMA,2024-05-01,-11450.000915527344
+"NQ/CL, 10%",own_es95_tail,EWMA,2026-02-18,-11440.00244140625
+"NQ/CL, 10%",own_es95_tail,EWMA,2026-03-10,-11319.999694824219
+"NQ/CL, 10%",own_es95_tail,EWMA,2025-04-09,-11079.986572265625
+"NQ/CL, 10%",own_es95_tail,EWMA,2024-10-03,-10830.001831054688
+"NQ/CL, 10%",own_es95_tail,EWMA,2026-01-08,-10619.979858398438
+"NQ/CL, 10%",own_es95_tail,EWMA,2025-03-31,-10600.013732910156
+"NQ/CL, 10%",own_es95_tail,EWMA,2026-01-23,-10259.994506835938
+"NQ/CL, 10%",own_es95_tail,EWMA,2024-08-05,-9700.011596679688
+"NQ/CL, 10%",own_es95_tail,EWMA,2025-08-01,-9658.665000915527
+"NQ/CL, 10%",own_es95_tail,EWMA,2026-03-27,-9315.0
+"NQ/CL, 10%",own_es95_tail,EWMA,2026-10-21,-9279.998779296875
+"NQ/CL, 10%",own_es95_tail,EWMA,2025-06-17,-9209.999084472656
+"NQ/CL, 10%",own_es95_tail,EWMA,2024-08-26,-9208.702674865723
+"NQ/CL, 10%",own_es95_tail,EWMA,2024-05-30,-9204.998779296875
+"NQ/CL, 10%",own_es95_tail,EWMA,2024-08-12,-9190.003662109375
+"NQ/CL, 10%",own_es95_tail,EWMA,2024-09-03,-9155.163284301758
+"NQ/CL, 10%",own_es95_tail,EWMA,2026-05-15,-9120.0
+"NQ/CL, 10%",own_es95_tail,EWMA,2025-04-17,-8839.996337890625
+"NQ/CL, 10%",own_es95_tail,EWMA,2026-01-27,-8799.991607666016
+"NQ/CL, 10%",own_es95_tail,EWMA,2024-08-22,-8785.003662109375
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2026-06-05,-29235.0
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2026-03-10,-22809.999389648438
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2025-06-13,-19760.009765625
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2025-10-23,-19740.005493164062
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2026-11-04,-15939.987182617188
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2024-12-18,-15920.0
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2026-11-02,-15320.00732421875
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2024-07-19,-14525.074764251709
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2024-05-01,-14419.501220703125
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2024-07-24,-13252.595489501953
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2025-01-27,-13055.0
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2025-06-11,-12679.99267578125
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2024-08-07,-12549.690634765626
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2024-01-31,-11917.923778533936
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2024-10-31,-11560.003051757812
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2024-02-13,-11530.0
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2026-03-26,-11470.0
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2026-02-18,-11440.00244140625
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2025-04-09,-11079.986572265625
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2026-01-29,-11049.995422363281
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2024-10-03,-10830.001831054688
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2026-01-08,-10619.979858398438
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2025-03-31,-10600.013732910156
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2026-01-27,-10559.989929199219
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2026-01-23,-10259.994506835938
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2026-01-13,-9900.009155273438
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2024-08-05,-9736.48159790039
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2025-09-24,-9692.485080718994
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2024-04-30,-9459.98779296875
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2026-03-27,-9315.0
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2026-10-21,-9279.998779296875
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2024-05-30,-9243.95378112793
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2025-06-17,-9209.999084472656
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2024-08-26,-9208.702674865723
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2024-08-12,-9190.003662109375
+"NQ/CL, 10%",own_es95_tail,Historical Q95,2024-09-03,-9155.163284301758
+"NQ/CL, 10%",own_es95_tail,ML Q95,2026-06-05,-29235.0
+"NQ/CL, 10%",own_es95_tail,ML Q95,2026-03-10,-22851.72438812256
+"NQ/CL, 10%",own_es95_tail,ML Q95,2025-06-13,-19760.009765625
+"NQ/CL, 10%",own_es95_tail,ML Q95,2026-11-04,-15939.987182617188
+"NQ/CL, 10%",own_es95_tail,ML Q95,2024-12-18,-15920.0
+"NQ/CL, 10%",own_es95_tail,ML Q95,2026-11-02,-15320.00732421875
+"NQ/CL, 10%",own_es95_tail,ML Q95,2024-07-19,-14525.074764251709
+"NQ/CL, 10%",own_es95_tail,ML Q95,2024-05-01,-14419.501220703125
+"NQ/CL, 10%",own_es95_tail,ML Q95,2024-07-24,-13252.595489501953
+"NQ/CL, 10%",own_es95_tail,ML Q95,2025-01-27,-13055.0
+"NQ/CL, 10%",own_es95_tail,ML Q95,2025-06-11,-12679.99267578125
+"NQ/CL, 10%",own_es95_tail,ML Q95,2024-08-07,-12549.690634765626
+"NQ/CL, 10%",own_es95_tail,ML Q95,2025-10-23,-12407.54457763672
+"NQ/CL, 10%",own_es95_tail,ML Q95,2024-01-31,-11917.923778533936
+"NQ/CL, 10%",own_es95_tail,ML Q95,2024-02-13,-11530.0
+"NQ/CL, 10%",own_es95_tail,ML Q95,2026-03-26,-11470.0
+"NQ/CL, 10%",own_es95_tail,ML Q95,2026-02-18,-11440.00244140625
+"NQ/CL, 10%",own_es95_tail,ML Q95,2025-04-09,-11079.986572265625
+"NQ/CL, 10%",own_es95_tail,ML Q95,2026-01-29,-11049.995422363281
+"NQ/CL, 10%",own_es95_tail,ML Q95,2024-10-03,-10830.001831054688
+"NQ/CL, 10%",own_es95_tail,ML Q95,2026-01-08,-10619.979858398438
+"NQ/CL, 10%",own_es95_tail,ML Q95,2025-03-31,-10600.013732910156
+"NQ/CL, 10%",own_es95_tail,ML Q95,2026-01-27,-10559.989929199219
+"NQ/CL, 10%",own_es95_tail,ML Q95,2026-01-23,-10259.994506835938
+"NQ/CL, 10%",own_es95_tail,ML Q95,2026-01-13,-9900.009155273438
+"NQ/CL, 10%",own_es95_tail,ML Q95,2024-08-05,-9736.48159790039
+"NQ/CL, 10%",own_es95_tail,ML Q95,2024-04-30,-9459.98779296875
+"NQ/CL, 10%",own_es95_tail,ML Q95,2026-03-27,-9315.0
+"NQ/CL, 10%",own_es95_tail,ML Q95,2026-10-21,-9279.998779296875
+"NQ/CL, 10%",own_es95_tail,ML Q95,2024-05-30,-9243.95378112793
+"NQ/CL, 10%",own_es95_tail,ML Q95,2025-06-17,-9209.999084472656
+"NQ/CL, 10%",own_es95_tail,ML Q95,2024-08-26,-9208.702674865723
+"NQ/CL, 10%",own_es95_tail,ML Q95,2024-08-12,-9190.003662109375
+"NQ/CL, 10%",own_es95_tail,ML Q95,2026-05-15,-9120.0
+"NQ/CL, 10%",own_es95_tail,ML Q95,2025-04-17,-8839.996337890625
+"NQ/CL, 10%",own_es95_tail,ML Q95,2024-08-22,-8821.50866317749
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2026-06-05,-29235.0
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2026-03-10,-22809.999389648438
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2025-06-13,-19760.009765625
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2025-10-23,-19740.005493164062
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2026-11-04,-15939.987182617188
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2024-12-18,-15920.0
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2026-11-02,-15320.00732421875
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2024-07-19,-14525.074764251709
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2024-05-01,-14419.501220703125
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2026-02-18,-14300.003051757812
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2026-01-29,-13259.994506835938
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2024-07-24,-13252.595489501953
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2025-01-27,-13055.0
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2025-06-11,-12679.99267578125
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2024-08-07,-12549.690634765626
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2026-03-03,-12124.548400878906
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2024-01-31,-11917.923778533936
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2024-10-31,-11560.003051757812
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2024-02-13,-11530.0
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2025-04-09,-11079.986572265625
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2024-10-03,-10830.001831054688
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2026-01-08,-10619.979858398438
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2025-03-31,-10600.013732910156
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2026-01-27,-10559.989929199219
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2026-01-23,-10259.994506835938
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2026-01-13,-9900.009155273438
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2024-08-05,-9736.48159790039
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2025-09-24,-9692.485080718994
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2024-04-30,-9459.98779296875
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2026-03-27,-9364.819999694824
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2026-10-21,-9279.998779296875
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2024-05-30,-9243.95378112793
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2025-06-17,-9209.999084472656
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2024-08-26,-9208.702674865723
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2024-08-12,-9190.003662109375
+"NQ/CL, 10%",own_es95_tail,GARCH Q95,2026-05-15,-9120.0
+"NQ/CL, 10%",historical_common_stress,EWMA,2024-01-31,-11917.923778533936
+"NQ/CL, 10%",historical_common_stress,EWMA,2024-02-13,-11530.0
+"NQ/CL, 10%",historical_common_stress,EWMA,2024-04-30,-3016.665293121338
+"NQ/CL, 10%",historical_common_stress,EWMA,2024-05-01,-11450.000915527344
+"NQ/CL, 10%",historical_common_stress,EWMA,2024-05-30,-9204.998779296875
+"NQ/CL, 10%",historical_common_stress,EWMA,2024-07-19,-14485.009765625
+"NQ/CL, 10%",historical_common_stress,EWMA,2024-07-24,-13252.595489501953
+"NQ/CL, 10%",historical_common_stress,EWMA,2024-08-05,-9700.011596679688
+"NQ/CL, 10%",historical_common_stress,EWMA,2024-08-07,-12370.025634765625
+"NQ/CL, 10%",historical_common_stress,EWMA,2024-08-12,-9190.003662109375
+"NQ/CL, 10%",historical_common_stress,EWMA,2024-08-26,-9208.702674865723
+"NQ/CL, 10%",historical_common_stress,EWMA,2024-09-03,-9155.163284301758
+"NQ/CL, 10%",historical_common_stress,EWMA,2024-10-03,-10830.001831054688
+"NQ/CL, 10%",historical_common_stress,EWMA,2024-10-31,-11560.003051757812
+"NQ/CL, 10%",historical_common_stress,EWMA,2024-12-18,-15920.0
+"NQ/CL, 10%",historical_common_stress,EWMA,2025-01-27,-13055.0
+"NQ/CL, 10%",historical_common_stress,EWMA,2025-03-31,-10600.013732910156
+"NQ/CL, 10%",historical_common_stress,EWMA,2025-04-09,-11079.986572265625
+"NQ/CL, 10%",historical_common_stress,EWMA,2025-06-11,-12679.99267578125
+"NQ/CL, 10%",historical_common_stress,EWMA,2025-06-13,-19760.009765625
+"NQ/CL, 10%",historical_common_stress,EWMA,2025-06-17,-9209.999084472656
+"NQ/CL, 10%",historical_common_stress,EWMA,2025-09-24,-8112.487064361572
+"NQ/CL, 10%",historical_common_stress,EWMA,2025-10-23,-16480.899578094482
+"NQ/CL, 10%",historical_common_stress,EWMA,2026-01-08,-10619.979858398438
+"NQ/CL, 10%",historical_common_stress,EWMA,2026-01-13,-8250.007629394531
+"NQ/CL, 10%",historical_common_stress,EWMA,2026-01-23,-10259.994506835938
+"NQ/CL, 10%",historical_common_stress,EWMA,2026-01-27,-8799.991607666016
+"NQ/CL, 10%",historical_common_stress,EWMA,2026-01-29,-6629.997253417969
+"NQ/CL, 10%",historical_common_stress,EWMA,2026-02-18,-11440.00244140625
+"NQ/CL, 10%",historical_common_stress,EWMA,2026-03-10,-11319.999694824219
+"NQ/CL, 10%",historical_common_stress,EWMA,2026-03-26,-11470.0
+"NQ/CL, 10%",historical_common_stress,EWMA,2026-03-27,-9315.0
+"NQ/CL, 10%",historical_common_stress,EWMA,2026-06-05,-29235.0
+"NQ/CL, 10%",historical_common_stress,EWMA,2026-10-21,-9279.998779296875
+"NQ/CL, 10%",historical_common_stress,EWMA,2026-11-02,-15320.00732421875
+"NQ/CL, 10%",historical_common_stress,EWMA,2026-11-04,-8014.053592681885
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2024-01-31,-11917.923778533936
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2024-02-13,-11530.0
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2024-04-30,-9459.98779296875
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2024-05-01,-14419.501220703125
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2024-05-30,-9243.95378112793
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2024-07-19,-14525.074764251709
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2024-07-24,-13252.595489501953
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2024-08-05,-9736.48159790039
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2024-08-07,-12549.690634765626
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2024-08-12,-9190.003662109375
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2024-08-26,-9208.702674865723
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2024-09-03,-9155.163284301758
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2024-10-03,-10830.001831054688
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2024-10-31,-11560.003051757812
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2024-12-18,-15920.0
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2025-01-27,-13055.0
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2025-03-31,-10600.013732910156
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2025-04-09,-11079.986572265625
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2025-06-11,-12679.99267578125
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2025-06-13,-19760.009765625
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2025-06-17,-9209.999084472656
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2025-09-24,-9692.485080718994
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2025-10-23,-19740.005493164062
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2026-01-08,-10619.979858398438
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2026-01-13,-9900.009155273438
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2026-01-23,-10259.994506835938
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2026-01-27,-10559.989929199219
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2026-01-29,-11049.995422363281
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2026-02-18,-11440.00244140625
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2026-03-10,-22809.999389648438
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2026-03-26,-11470.0
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2026-03-27,-9315.0
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2026-06-05,-29235.0
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2026-10-21,-9279.998779296875
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2026-11-02,-15320.00732421875
+"NQ/CL, 10%",historical_common_stress,Historical Q95,2026-11-04,-15939.987182617188
+"NQ/CL, 10%",historical_common_stress,ML Q95,2024-01-31,-11917.923778533936
+"NQ/CL, 10%",historical_common_stress,ML Q95,2024-02-13,-11530.0
+"NQ/CL, 10%",historical_common_stress,ML Q95,2024-04-30,-9459.98779296875
+"NQ/CL, 10%",historical_common_stress,ML Q95,2024-05-01,-14419.501220703125
+"NQ/CL, 10%",historical_common_stress,ML Q95,2024-05-30,-9243.95378112793
+"NQ/CL, 10%",historical_common_stress,ML Q95,2024-07-19,-14525.074764251709
+"NQ/CL, 10%",historical_common_stress,ML Q95,2024-07-24,-13252.595489501953
+"NQ/CL, 10%",historical_common_stress,ML Q95,2024-08-05,-9736.48159790039
+"NQ/CL, 10%",historical_common_stress,ML Q95,2024-08-07,-12549.690634765626
+"NQ/CL, 10%",historical_common_stress,ML Q95,2024-08-12,-9190.003662109375
+"NQ/CL, 10%",historical_common_stress,ML Q95,2024-08-26,-9208.702674865723
+"NQ/CL, 10%",historical_common_stress,ML Q95,2024-09-03,-5909.986572265625
+"NQ/CL, 10%",historical_common_stress,ML Q95,2024-10-03,-10830.001831054688
+"NQ/CL, 10%",historical_common_stress,ML Q95,2024-10-31,-1500.2205517578125
+"NQ/CL, 10%",historical_common_stress,ML Q95,2024-12-18,-15920.0
+"NQ/CL, 10%",historical_common_stress,ML Q95,2025-01-27,-13055.0
+"NQ/CL, 10%",historical_common_stress,ML Q95,2025-03-31,-10600.013732910156
+"NQ/CL, 10%",historical_common_stress,ML Q95,2025-04-09,-11079.986572265625
+"NQ/CL, 10%",historical_common_stress,ML Q95,2025-06-11,-12679.99267578125
+"NQ/CL, 10%",historical_common_stress,ML Q95,2025-06-13,-19760.009765625
+"NQ/CL, 10%",historical_common_stress,ML Q95,2025-06-17,-9209.999084472656
+"NQ/CL, 10%",historical_common_stress,ML Q95,2025-09-24,-8112.487064361572
+"NQ/CL, 10%",historical_common_stress,ML Q95,2025-10-23,-12407.54457763672
+"NQ/CL, 10%",historical_common_stress,ML Q95,2026-01-08,-10619.979858398438
+"NQ/CL, 10%",historical_common_stress,ML Q95,2026-01-13,-9900.009155273438
+"NQ/CL, 10%",historical_common_stress,ML Q95,2026-01-23,-10259.994506835938
+"NQ/CL, 10%",historical_common_stress,ML Q95,2026-01-27,-10559.989929199219
+"NQ/CL, 10%",historical_common_stress,ML Q95,2026-01-29,-11049.995422363281
+"NQ/CL, 10%",historical_common_stress,ML Q95,2026-02-18,-11440.00244140625
+"NQ/CL, 10%",historical_common_stress,ML Q95,2026-03-10,-22851.72438812256
+"NQ/CL, 10%",historical_common_stress,ML Q95,2026-03-26,-11470.0
+"NQ/CL, 10%",historical_common_stress,ML Q95,2026-03-27,-9315.0
+"NQ/CL, 10%",historical_common_stress,ML Q95,2026-06-05,-29235.0
+"NQ/CL, 10%",historical_common_stress,ML Q95,2026-10-21,-9279.998779296875
+"NQ/CL, 10%",historical_common_stress,ML Q95,2026-11-02,-15320.00732421875
+"NQ/CL, 10%",historical_common_stress,ML Q95,2026-11-04,-15939.987182617188
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2024-01-31,-11917.923778533936
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2024-02-13,-11530.0
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2024-04-30,-9459.98779296875
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2024-05-01,-14419.501220703125
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2024-05-30,-9243.95378112793
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2024-07-19,-14525.074764251709
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2024-07-24,-13252.595489501953
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2024-08-05,-9736.48159790039
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2024-08-07,-12549.690634765626
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2024-08-12,-9190.003662109375
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2024-08-26,-9208.702674865723
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2024-09-03,-5909.986572265625
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2024-10-03,-10830.001831054688
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2024-10-31,-11560.003051757812
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2024-12-18,-15920.0
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2025-01-27,-13055.0
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2025-03-31,-10600.013732910156
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2025-04-09,-11079.986572265625
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2025-06-11,-12679.99267578125
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2025-06-13,-19760.009765625
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2025-06-17,-9209.999084472656
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2025-09-24,-9692.485080718994
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2025-10-23,-19740.005493164062
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2026-01-08,-10619.979858398438
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2026-01-13,-9900.009155273438
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2026-01-23,-10259.994506835938
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2026-01-27,-10559.989929199219
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2026-01-29,-13259.994506835938
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2026-02-18,-14300.003051757812
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2026-03-10,-22809.999389648438
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2026-03-26,-7357.236339569092
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2026-03-27,-9364.819999694824
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2026-06-05,-29235.0
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2026-10-21,-9279.998779296875
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2026-11-02,-15320.00732421875
+"NQ/CL, 10%",historical_common_stress,GARCH Q95,2026-11-04,-15939.987182617188
