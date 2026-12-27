@@ -1,10 +1,20 @@
 # Qf2
 
-## Current experiment (v1.8.6)
+## Trading signal experiment (v1.8.8-r2)
+
+The 252-session trend sets direction, a dollar Q95 budget caps contracts, and a calibrated classifier decides whether to open or add to a position. Risk reductions remain mandatory.
+
+Across 731 previously studied sessions, the ML strategy achieved a net Sharpe of 1.240 and daily ES95 of 0.876%, compared with 0.725 and 1.015% for 63-session momentum confirmation. Estimated annualized portfolio risk differed (3.94% versus 4.73%). Both paired 95% intervals for the differences included zero. These exploratory results do not establish a timing advantage at comparable risk.
+
+- [Signal specification](trading_signal/qf2_v1_8_8_trading_signal_proposal_r2.md)
+- [Backtest report and calibration plot](trading_signal/v1.8.8/README.md)
+- [Code](trading_signal/v1.8.8/signal_backtest.py) and [results](trading_signal/v1.8.8/results)
+
+## Q95 feature and model comparison (v1.8.6)
 
 This project tests whether forecasts of the 95th percentile of single-contract downside loss can reduce after-cost tail losses in a daily futures trend strategy. The 252-session signal sets direction. Risk forecasts adjust contract counts for Nasdaq-100, gold, and WTI crude oil.
 
-v1.8.6 tests a 63-session trend efficiency feature and linear quantile regression separately against the original 11-feature Q95 tree. In the three-market 10% risk-cap scenario, net ES95 was 0.887% for the original tree, 0.914% with trend efficiency, and 0.835% for the linear model. Maximum drawdown was 6.48% for the linear model and 5.46% for the original tree. All six adjusted ES95 difference intervals included zero. The tests reuse the 731 evaluation dates, and the original tree remains the primary specification.
+v1.8.6 tests a 63-session trend efficiency feature and linear quantile regression separately against the original 11-feature Q95 tree. In the three-market 10% risk-cap scenario, net ES95 was 0.883% for the original tree, 0.910% with trend efficiency, and 0.831% for the linear model. The revised ES95 averages exactly the worst 5% of observations with fractional weight at the cutoff. Maximum drawdown was 6.48% for the linear model and 5.46% for the original tree. All six adjusted ES95 difference intervals included zero. The tests reuse the 731 evaluation dates, and the original tree remains the primary specification.
 
 - [Research report](project_reports/v1.8.6/course_project_v1_8_6.md)
 - [Experiment code](project_reports/v1.8.6/separate_q95_experiment.py)
@@ -22,6 +32,7 @@ Compare machine-learning and rolling historical forecasts of the same downside l
 
 | Version | Contents |
 | --- | --- |
+| [v1.8.8-r2](trading_signal/v1.8.8) | Probability-based entry filter and execution audit |
 | [v1.8.6](project_reports/v1.8.6) | Independent trend efficiency and linear Q95 experiments |
 | [v1.8.5](project_reports/v1.8.5) | Adverse variance share and short-term adverse move tests |
 | [v1.8.4](project_reports/v1.8.4) | GARCH relative volatility feature experiment |
@@ -41,4 +52,5 @@ Use Python 3.14 with the [tested dependencies](project_reports/v1.3/requirements
 ```sh
 python -m pip install -r project_reports/v1.3/requirements-stage2.txt
 python project_reports/v1.8.6/separate_q95_experiment.py
+python trading_signal/v1.8.8/signal_backtest.py
 ```

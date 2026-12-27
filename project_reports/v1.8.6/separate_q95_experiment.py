@@ -19,6 +19,16 @@ LINEAR = "Linear Q95, original 11 features"
 ALPHAS = (.001, .01)
 
 
+def empirical_es95_pct(returns):
+    """Integrate the empirical worst 5% of returns, expressed as a positive loss in percent."""
+    tail_count = returns.shape[-1] / 20
+    whole = int(tail_count)
+    fraction = tail_count - whole
+    partitioned = np.partition(returns, whole, axis=-1)
+    tail_sum = partitioned[..., :whole].sum(axis=-1) + fraction * partitioned[..., whole]
+    return -100 * tail_sum / tail_count
+
+
 def trend_efficiency(moves, direction):
     values = np.full_like(moves, np.nan)
     for i in range(moves.shape[1]):
@@ -96,13 +106,19 @@ def run():
     paired_pnl = ledger.pivot(index="date", columns=["scenario", "strategy"], values="net_pnl")
     assert paired_pnl.shape == (731, 9) and np.isfinite(paired_pnl).all().all()
     pairs = ((TREE_FEATURE, prior.MODEL), (LINEAR, prior.MODEL))
+    summary = pd.concat(summaries, ignore_index=True)
+    es95 = (ledger.groupby(["scenario", "strategy"]).net_pnl
+            .apply(lambda pnl: empirical_es95_pct(pnl.to_numpy() / bt.CAPITAL))
+            .rename("es95_pct"))
+    summary = summary.drop(columns="es95_pct").join(es95, on=["scenario", "strategy"])
+    summary["cumulative_net_pnl_pct"] = summary.cumulative_net_pnl / bt.CAPITAL * 100
     output = ROOT / "results"
     output.mkdir(exist_ok=True)
     artifacts = {
-        "ledger": ledger, "summary": pd.concat(summaries, ignore_index=True),
+        "ledger": ledger, "summary": summary,
         "forecast_scores": pd.DataFrame(scores), "forecasts": pd.concat(forecasts, ignore_index=True),
         "risk_audit": pd.concat(risk_audits, ignore_index=True), "fit_audit": pd.DataFrame(fit_audits),
-        "es95_inference": garch.paired_inference(ledger, pairs),
+        "es95_inference": garch.paired_inference(ledger, pairs, tail_metric=empirical_es95_pct),
     }
     for name, frame in artifacts.items():
         frame.to_csv(output / f"{name}.csv", index=False)

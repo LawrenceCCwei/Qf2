@@ -52,7 +52,11 @@ def split_masks(data, universe, year):
 
 
 def rolling_q95(label, valid, release, asof):
-    """Use the last 504 labels that have actually completed by the decision."""
+    """Take the per-market sample 95th percentile of the latest completed labels.
+
+    The trailing window holds up to 504 valid labels, with a minimum of 252.
+    A label enters the window when its holding-period loss becomes observable.
+    """
     valid_rows = np.flatnonzero(valid)
     completed = np.searchsorted(release[valid_rows], asof, side="right")
     counts = np.minimum(completed, 504)
@@ -154,7 +158,7 @@ def downside_fold(data, markets, year):
                      "ineligible decision/features" if not eligible[d,i] else
                      "insufficient historical labels" if counts[d,i]<252 else "missing forecast"))
     return dict(match=match_dates, test=test_dates, ewma=ewma, q_weights=q_weights, common=common,
-                audit=audit, forecasts=forecast_rows)
+                audit=audit, forecasts=forecast_rows, calibrated_tree=calibrated[1])
 
 
 def cap_filter(cap):
@@ -259,7 +263,7 @@ def holm(p_values):
     return adjusted
 
 
-def inference(ledger):
+def inference(ledger, *, tail_metric=tail_loss):
     tests = (
         (0, MODEL, HIST), (0, MODEL, EWMA), (0, HIST, EWMA),
         (1, MODEL, HIST), (2, MODEL, HIST), (2, MODEL, EWMA),
@@ -271,13 +275,13 @@ def inference(ledger):
     indices = ((starts[...,None]+np.arange(20))%size).reshape(10_000,-1)[:,:size]
     batches = np.array_split(indices,313)
     sampled = {
-        key: np.concatenate([tail_loss(wide[key].to_numpy()[b]) for b in batches])
+        key: np.concatenate([tail_metric(wide[key].to_numpy()[b]) for b in batches])
         for key in wide.columns
     }
     rows = []
     for j, (i,treatment,control) in enumerate(tests):
         a,b=(SCENARIOS[i],treatment),(SCENARIOS[i],control)
-        observed = tail_loss(wide[a].to_numpy())-tail_loss(wide[b].to_numpy())
+        observed = tail_metric(wide[a].to_numpy())-tail_metric(wide[b].to_numpy())
         draws = sampled[a]-sampled[b]
         tail = .025 if j==0 else .005
         low,high = np.quantile(draws,[tail,1-tail])

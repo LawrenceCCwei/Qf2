@@ -468,7 +468,7 @@ def test_multipliers(data, yearly):
 
 def simulate(data, multipliers, trend_length=252, markets=MARKETS, *,
              strategies=STRATEGIES, score_dates=None, liquidate=True, position_filter=None,
-             decision_trace=None):
+             decision_trace=None, propose_position=None):
     test = data["test_idx"] if score_dates is None else score_dates
     calendar = data["calendar"]
     positions = np.zeros((len(strategies), 3), dtype=int)
@@ -525,7 +525,9 @@ def simulate(data, multipliers, trend_length=252, markets=MARKETS, *,
             target_next = positions.copy()
             if np.isfinite(notional).all():
                 for j, strategy in enumerate(strategies):
-                    if strategy == "A":
+                    if propose_position is not None:
+                        proposed = propose_position(strategy, t, base[2], positions[j].copy())
+                    elif strategy == "A":
                         proposed = base[0]
                     elif strategy == "B":
                         proposed = base[1]
