@@ -4,6 +4,16 @@
 
 [期末簡報（PowerPoint，18 頁）](trading_signal/v1.8.8/presentation/Qf2_v1.8.8_研究簡報.pptx) · [中文研究報告](trading_signal/v1.8.8/course_report_v1_8_8.md) · [績效總表](trading_signal/v1.8.8/results/summary.csv) · [重現步驟](#reproduce)
 
+## 後續探索研究（v1.8.9 至 v1.9.1）
+
+| 版本 | 研究問題 | 結果 |
+|---|---|---|
+| [v1.9.1](trading_signal/v1.9.1/README.md) | 持倉資訊與高波動預警能否降低尾部損失？ | 2020–2023 與 2024–2026 各測試 21 組策略。預先指定的聯合預警未穩定改善績效，擴充持倉特徵的結果仍待驗證。 |
+| [v1.9.0](trading_signal/v1.9.0/README.md) | 立即加倉與等待一天的價值有何差異？ | 固定時間切分比較 18 組策略，每日依機率調倉增加成本。 |
+| [v1.8.9](trading_signal/v1.8.9/README.md) | 機率能否辨識有利的進場機會？ | 比較 1、5、10、20 日預測，並分解各年與各市場的損益。 |
+
+歷史重播只採用當時可得的資料估計模型。這些期間已參與研究設計，尚需新資料獨立驗證。上方期末報告和簡報維持 v1.8.8。
+
 ## Trading signal experiment (v1.8.8-r2)
 
 The 252-session trend sets direction, a dollar Q95 budget caps contracts, and a calibrated classifier decides whether to open or add to a position. Risk reductions remain mandatory.
@@ -60,4 +70,8 @@ python -m pip install -r project_reports/v1.3/requirements-stage2.txt
 python project_reports/v1.8.6/separate_q95_experiment.py
 python trading_signal/v1.8.8/signal_backtest.py
 python trading_signal/v1.8.8/diagnostics.py
+python trading_signal/v1.8.9/study.py
+python trading_signal/v1.8.9/placebo.py
+python trading_signal/v1.9.0/research.py
+python trading_signal/v1.9.1/study.py
 ```
