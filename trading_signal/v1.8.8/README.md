@@ -62,6 +62,6 @@ python trading_signal/v1.8.8/signal_backtest.py
 ## 課程報告與第二階段診斷
 
 - [v1.8.8 研究報告](course_report_v1_8_8.md)：分開說明 Overview 與 Background，統一記號、單位及 ES95 估計，列出模型至委託的完整公式。
-- [研究簡報](presentation/Qf2_v1.8.8_研究簡報.pptx)：16 頁，含符號用途、逐步公式與 NQ、GC 開倉實例。
+- [研究簡報](presentation/Qf2_v1.8.8_研究簡報.pptx)：18 頁，含符號用途、逐步公式、NQ 與 GC 開倉實例，以及每日 ES95 和季度累計淨損益圖。
 - [年度策略診斷](results/annual_diagnostics.csv) · [市場損益分解](results/market_contributions.csv) · [開倉機會及機率診斷](results/entry_opportunities.csv)：只分解原有 731 日帳本，沒有重新選參數。
 - 重現：先執行 `signal_backtest.py`，再執行 `python trading_signal/v1.8.8/diagnostics.py`。2026 年 ML 在 227 日中有 190 日空手，對風險未配平的結果須保留解讀。

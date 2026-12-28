@@ -1,5 +1,9 @@
 # Qf2
 
+## 量化金融期末專題｜Can Machine Learning Reduce Tail Risk in Futures Trend Following?
+
+[期末簡報（PowerPoint，18 頁）](trading_signal/v1.8.8/presentation/Qf2_v1.8.8_研究簡報.pptx) · [中文研究報告](trading_signal/v1.8.8/course_report_v1_8_8.md) · [績效總表](trading_signal/v1.8.8/results/summary.csv) · [重現步驟](#reproduce)
+
 ## Trading signal experiment (v1.8.8-r2)
 
 The 252-session trend sets direction, a dollar Q95 budget caps contracts, and a calibrated classifier decides whether to open or add to a position. Risk reductions remain mandatory.
