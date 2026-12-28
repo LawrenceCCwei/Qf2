@@ -24,7 +24,7 @@ GRID = np.arange(65, 151, 5) / 100
 SCENARIOS = ("Three markets, 10%", "Three markets, uncapped", "NQ/CL, 10%")
 
 
-def split_masks(data, universe, year):
+def split_masks(data, universe, year, *, test_end=None):
     dates = data["calendar"]
     release_idx = np.arange(len(dates)) + 2
     released = np.full(len(dates), np.datetime64("NaT"), dtype="datetime64[ns]")
@@ -40,7 +40,7 @@ def split_masks(data, universe, year):
         "validation": (pd.Timestamp(year-3, 1, 1), pd.Timestamp(year-3, 12, 31)),
         "forecast_calibration": (pd.Timestamp(year-2, 1, 1), pd.Timestamp(year-2, 12, 31)),
         "risk_matching": (pd.Timestamp(year-1, 1, 1), pd.Timestamp(year-1, 12, 31)),
-        "test": (pd.Timestamp(year, 1, 1), min(bt.TEST_END, pd.Timestamp(year, 12, 31))),
+        "test": (pd.Timestamp(year, 1, 1), min(bt.TEST_END, pd.Timestamp(year, 12, 31) if test_end is None else test_end)),
     }
     windows, masks = {}, {}
     for name, (start, end) in bounds.items():
@@ -72,8 +72,8 @@ def rolling_q95(label, valid, release, asof):
     return prediction, counts, latest
 
 
-def downside_fold(data, markets, year):
-    label, direction, release, windows, masks = split_masks(data, markets, year)
+def downside_fold(data, markets, year, *, test_end=None):
+    label, direction, release, windows, masks = split_masks(data, markets, year, test_end=test_end)
     dates = data["calendar"]
     active = np.isin(bt.MARKETS, markets)
     features = np.concatenate((data["features"], direction[..., None]), axis=2)
