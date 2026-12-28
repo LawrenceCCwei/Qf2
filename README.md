@@ -8,6 +8,8 @@ Across 731 previously studied sessions, the ML strategy achieved a net Sharpe of
 
 - [Signal specification](trading_signal/qf2_v1_8_8_trading_signal_proposal_r2.md)
 - [Backtest report and calibration plot](trading_signal/v1.8.8/README.md)
+- [Course research report](trading_signal/v1.8.8/course_report_v1_8_8.md) and [editable presentation](trading_signal/v1.8.8/presentation/Qf2_v1.8.8_研究簡報.pptx)
+- [Yearly diagnostics](trading_signal/v1.8.8/results/annual_diagnostics.csv), [market contributions](trading_signal/v1.8.8/results/market_contributions.csv), and [entry opportunities](trading_signal/v1.8.8/results/entry_opportunities.csv)
 - [Code](trading_signal/v1.8.8/signal_backtest.py) and [results](trading_signal/v1.8.8/results)
 
 ## Q95 feature and model comparison (v1.8.6)
@@ -53,4 +55,5 @@ Use Python 3.14 with the [tested dependencies](project_reports/v1.3/requirements
 python -m pip install -r project_reports/v1.3/requirements-stage2.txt
 python project_reports/v1.8.6/separate_q95_experiment.py
 python trading_signal/v1.8.8/signal_backtest.py
+python trading_signal/v1.8.8/diagnostics.py
 ```
