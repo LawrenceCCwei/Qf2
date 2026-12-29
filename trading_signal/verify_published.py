@@ -34,7 +34,15 @@ def main():
     check(c, raw, {p for p in raw if p.startswith("data/") and p!="data/sources.csv"})
     check(d/"results", read(d/"verification.json"))
     check(e, read(e/"verification.json"), {"run/state.json","run/sessions.jsonl","run/heartbeats.jsonl"})
-    check(e, read(e/"delivery.json")["files"], {"checkpoint.md","work/event_check.log","work/fit_check.log","work/intervention_check.log"})
+    delivery = read(e/"delivery.json")["files"]
+    # 64d75fc removed the pre-publication status note. Pin both known texts.
+    original = "01275f59719a11e51a31dc5119ff8c753c95c92bc6e1ada0ffb13fe00f3530a6"
+    published = "c1620c04a8472e65e400fcfa09bc0f470fc93079864ea1578d5b7811d11f0ca2"
+    if delivery["README.md"] != original:
+        raise ValueError("Unexpected v1.9.6 delivery manifest for README.md")
+    if hashlib.sha256((e/"README.md").read_bytes()).hexdigest() == published:
+        delivery["README.md"] = published
+    check(e, delivery, {"checkpoint.md","work/event_check.log","work/fit_check.log","work/intervention_check.log"})
     for tag in ("history","main"):
         x = [r for r in rows(e/"results/daily_effects.csv") if r["period"]==tag]
         y = next(r for r in rows(e/"results/stress_delta.csv") if r["period"]==tag and r["scenario"]=="5bps")
