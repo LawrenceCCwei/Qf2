@@ -1,4 +1,6 @@
-# Q95 研究存檔
+# 單口損失第 95 百分位（Q95）研究存檔
+
+[名詞、代號與單位](../docs/notation.md)
 
 [專案首頁](../README.md) · [交易訊號](../trading_signal/README.md) · [重現步驟](../docs/reproduce.md)
 

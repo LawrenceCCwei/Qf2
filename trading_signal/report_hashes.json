@@ -1,0 +1,54 @@
+{
+  "v1.8.8": {
+    "before": "8c566f4bd3f1d7e2fb539415ca198507ed302062222f2f092f5c6b2e828f277a",
+    "after": "ff2fe9abff39a7c3e9d739d282b9588b12a4d391a3d08937cbfebf77abab6399"
+  },
+  "v1.8.9": {
+    "before": "2156e37ce3ef2d103290630d84c712b2be4dbdc6de964b67f3e8329dfa1b798b",
+    "after": "a06a3d80176372fbe80ee46e53a88cdca3979023bb26b3bb2e38a6e3d3d60d31"
+  },
+  "v1.9.0": {
+    "before": "c57ba5bafc8bbaa99dc60f8f7df6da4d20d74ea5c4831238becb28d84b1773c2",
+    "after": "7e0f9c2235df71b656e060a1d0c2a600d0a21b406547d7165609422f8af45273"
+  },
+  "v1.9.1": {
+    "before": "76fcc1d18a30d9d476513a195b230ec3218f02dc0b78e6637faef24bd8218ed6",
+    "after": "b26a9a002416e230bfc4750659824b84d52b2ac6ac8d7458877163747fcba0c3"
+  },
+  "v1.9.2": {
+    "before": "3badb5d9c284868f28923e856e622bcaf87e422b7e23210c741e734623b0bf76",
+    "after": "6e33897a6776dcfa633118cd51e8714ac09c1cf4bdb4586c3bad94bc6e9f4d95"
+  },
+  "v1.9.3": {
+    "before": "fa873fceb9ca24d2c5e8edfdfe8ddf76df94047ee1c2675b955612eff339c1f1",
+    "after": "8a02e0d1f51102b9ca8dedd5e37640975f1ddf7d57b33ee7ec4ed3f0533e5505"
+  },
+  "v1.9.4": {
+    "before": "39566b3eaf5e9b4e73d83b72a82b918ad5d2ffcf5bd2195d398ce42cc6f7c703",
+    "after": "7130ba0e9716dd09cbda1595f6b103a39ec9a48a8cc4ee8eab7ac6b7a4ff8c9f"
+  },
+  "v1.9.5": {
+    "before": "c0a16dc92b2311afadbd9ee4656731ebe8d654c10404bece100e2a93ba4bf616",
+    "after": "363aba449958da98f373238c4417db252d3ec79ccffdf43068959dfa1bf20718"
+  },
+  "v1.9.6": {
+    "before": "c1620c04a8472e65e400fcfa09bc0f470fc93079864ea1578d5b7811d11f0ca2",
+    "after": "6a98c7522df4399714c01c0014a40ea706806c2113bedd770b1de2e243f056dc"
+  },
+  "v1.9.7": {
+    "before": "0553022b113be87266e393dcddb6a91a464def402fe78518410d8bb5675db563",
+    "after": "9f5cbec97a4119494e5f850631f558e2d4d55d137dabb4e99e1d06614dc0b847"
+  },
+  "v1.9.8": {
+    "before": "ff553a43eb9cba16cad70734603dbb56a6a654c820ab4b1dda6dd436320e2c9a",
+    "after": "6e9d6c0b25c385ecf52f089394e0fe1655d2c35dc3c4adac59661c35f39f2863"
+  },
+  "v1.9.9": {
+    "before": "7c6cd67d162ec1838a9f1d944d842234fc90834342b610a34b2e5f302926c4bd",
+    "after": "848bf6266c3c79c7fa89d25bfdc6e5e6fc9612eca867fb2fa28b5b6fafdd040d"
+  },
+  "v1.10.0": {
+    "before": "acff9ddef5b2529ce17785260004c3387d9d89166ef1020d7a603acfb53ca3e9",
+    "after": "b43a552d1536b912e6a38eb98a1d4a35a188be4dfb27ac2f42ecd621cad559af"
+  }
+}

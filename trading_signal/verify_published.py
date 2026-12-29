@@ -15,6 +15,11 @@ def check(folder, manifest, omitted=()):
         if name in omitted:
             continue
         path = folder / name
+        if name == "README.md" and folder.parent == ROOT:
+            revised = read(ROOT/"report_hashes.json")[folder.name]
+            if expected != revised["before"]:
+                raise ValueError("Unexpected source report hash for " + folder.name)
+            expected = revised["after"]
         if hashlib.sha256(path.read_bytes()).hexdigest() != expected:
             raise ValueError(path)
         verified += 1
@@ -76,8 +81,7 @@ def main():
     published = "c1620c04a8472e65e400fcfa09bc0f470fc93079864ea1578d5b7811d11f0ca2"
     if delivery["README.md"] != original:
         raise ValueError("Unexpected v1.9.6 delivery manifest for README.md")
-    if hashlib.sha256((e/"README.md").read_bytes()).hexdigest() == published:
-        delivery["README.md"] = published
+    delivery["README.md"] = published
     check(e, delivery, {"checkpoint.md","work/event_check.log","work/fit_check.log","work/intervention_check.log"})
     for tag in ("history","main"):
         x = [r for r in rows(e/"results/daily_effects.csv") if r["period"]==tag]
@@ -85,6 +89,9 @@ def main():
         for col,ref in [("net_pnl_pp","net"),("es_delta_pp","es"),("trading_cost_pp","cost")]:
             if not math.isclose(sum(float(r[col]) for r in x),float(y[ref]),abs_tol=1e-9):
                 raise ValueError((tag,col))
+    for version, report in read(ROOT/"report_hashes.json").items():
+        if hashlib.sha256((ROOT/version/"README.md").read_bytes()).hexdigest() != report["after"]:
+            raise ValueError(version + " reader documentation")
     verify_recent()
     print("Published daily attribution reconciles. Raw market data and local runs excluded.")
 
