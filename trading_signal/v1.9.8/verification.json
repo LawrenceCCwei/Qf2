@@ -1,0 +1,13 @@
+{
+  "history_common.csv": "57fd8285b52dc178cfaa56373a0871b393558f5f2650f4680b815651c8bdbb14",
+  "history_ledger.csv": "94a3db4b3d373ffdc48dc44cf5015600e591f5795bf7432ff80acf771414a155",
+  "history_orders.csv": "b4d5b4d05faccf487c7897e0ac00ba420e5b131d0a05450f12db74dca3423b7f",
+  "history_state.csv": "0cff0a78e6cb6dd7c0d691a6f4f29b2aa9cc5ad1953eb44aabb0e628f912464b",
+  "intervals.csv": "e8e3ab0c6dcd5d3d85b41c2aecdce9dc23909d9567f8b8f03e277e42529e8402",
+  "main_common.csv": "f47cd4cf0827b0fa6c03654f4abd7a7da85b575835be9fee43fc9ff8868c03ea",
+  "main_ledger.csv": "84e70fa4f24cbb0c91850028f72af0e82aa7ca25bf85329db63e1be849087951",
+  "main_orders.csv": "e6dc3317308a5bf161b298bf8220510abe54b56c21b4ee0298e53e2da4a6da53",
+  "main_state.csv": "7683748d541446528f9a0ea50529c487710746457e37ae8bfd3bcf64617cd5f3",
+  "regime.csv": "c70809367c1ce4e4037804414baf9fc0c05e5706574214bfb5a0943ae699afa5",
+  "thresholds.csv": "8c96d6ead21ae357e1cbee3c12a440eaa1875e95af116bbe6c392662d98457fa"
+}
