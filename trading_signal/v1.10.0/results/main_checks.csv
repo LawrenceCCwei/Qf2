@@ -1,0 +1,9 @@
+period,mode,strategy,days,max_err
+main,fixed,Q,731,0.0
+main,fixed,V,731,0.0
+main,fixed,B1,731,0.0
+main,fixed,P85,731,0.0
+main,matched,Q,731,0.0
+main,matched,V,731,0.0
+main,matched,B1,731,0.0
+main,matched,P85,731,0.0

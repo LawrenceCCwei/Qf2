@@ -24,6 +24,42 @@ def rows(path):
     with path.open(encoding="utf-8-sig", newline="") as src:
         return list(csv.DictReader(src))
 
+def verify_recent():
+    f, g, h, latest = [ROOT / version for version in ("v1.9.7", "v1.9.8", "v1.9.9", "v1.10.0")]
+    check(f, read(f/"verification.json"))
+    check(g, read(g/"audit.json"))
+    check(g/"results", read(g/"verification.json"))
+    check(h, read(h/"published.json"))
+    manifest = read(latest/"delivery.json")
+    files = {key: value for key, value in manifest["files"].items() if not key.startswith("run/")}
+    # The published runbook redirects the local process log to the reproduction notes.
+    book = (latest/"RUNBOOK.md").read_bytes()
+    original = book.replace(b"(../../docs/reproduce.md#v1100)", b"(run/progress.jsonl)")
+    if hashlib.sha256(original).hexdigest() != files.pop("RUNBOOK.md"):
+        raise ValueError("Unexpected runbook change")
+    check(latest, files)
+    data = latest/"results"
+    draws = rows(data/"target_draws.csv")
+    if len(draws)*2 != manifest["replayed"] or len(rows(data/"reconciliation.csv"))*2 != manifest["independent_paths"]:
+        raise ValueError("Replay counts differ from delivery")
+    for period in ("history", "main"):
+        sample = [x for x in draws if x["period"] == period]
+        if [int(x["draw"]) for x in sample] != list(range(1, 6201)):
+            raise ValueError((period, "draw IDs"))
+        for col in ("es", "sr", "risk", "net", "es10", "sr10"):
+            for x in sample:
+                if not math.isclose(float(x[col]), float(x["B1_"+col])-float(x["V_"+col]), abs_tol=1e-9):
+                    raise ValueError((period, x["draw"], col))
+        metrics = {x["strategy"]: x for x in rows(data/f"{period}_metrics.csv")
+                   if x["mode"] == "dynamic" and x["case"] == "5bps"}
+        effect, = [x for x in rows(data/"effects.csv") if x["period"] == period
+                   and x["mode"] == "dynamic" and x["case"] == "5bps" and x["pair"] == "B1-V"]
+        for col in ("es", "sr", "risk", "net", "cost", "mdd"):
+            delta = float(metrics["B1"][col]) - float(metrics["V"][col])
+            if not math.isclose(delta, float(effect[col]), abs_tol=1e-9):
+                raise ValueError((period, col))
+    print("v1.10.0 replay counts, 12,400 paired draws and dynamic B1-V results verified.")
+
 def main():
     a,b,c,d,e = [ROOT / f"v1.9.{i}" for i in range(2,7)]
     check(a/"results", read(a/"results/verification.json")["sha256"])
@@ -49,6 +85,7 @@ def main():
         for col,ref in [("net_pnl_pp","net"),("es_delta_pp","es"),("trading_cost_pp","cost")]:
             if not math.isclose(sum(float(r[col]) for r in x),float(y[ref]),abs_tol=1e-9):
                 raise ValueError((tag,col))
+    verify_recent()
     print("Published daily attribution reconciles. Raw market data and local runs excluded.")
 
 if __name__=="__main__":
