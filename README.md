@@ -4,10 +4,17 @@
 
 [期末簡報（PowerPoint，18 頁）](trading_signal/v1.8.8/presentation/Qf2_v1.8.8_研究簡報.pptx) · [中文研究報告](trading_signal/v1.8.8/course_report_v1_8_8.md) · [績效總表](trading_signal/v1.8.8/results/summary.csv) · [重現步驟](#reproduce)
 
-## 後續探索研究（v1.8.9 至 v1.9.1）
+## 後續探索研究（v1.8.9 至 v1.9.6）
+
+在儲存庫根目錄執行 `python trading_signal/verify_published.py` 可離線核對 v1.9.2–v1.9.6 已發佈的結果。完整重播另需[行情來源](trading_signal/v1.9.4/data/sources.csv)及 [v1.9.4 清單](trading_signal/v1.9.4/results/audit.json)所列相同快照。請自行取得有使用權的檔案，現行下載結果可能不同。未附原始行情、批次暫存或本機環境。v1.9.6 的 delivery.json 與 verification.json 保留原執行紀錄，公開版 checkpoint 已移除本機路徑。v1.9.2 的 run_manifest 記錄原始工作區，舊版換行、v1.8.8 說明文件及未在本輪呼叫的 v1.8 paired_inference 選用參數與遠端有差異。v1.9.6 的 RUNBOOK 的 verify.py、delivery.py 指令限原始工作目錄。
 
 | 版本 | 研究問題 | 結果 |
 |---|---|---|
+| [v1.9.6](trading_signal/v1.9.6/README.md) | 金額誤差如何改變交易？ | 61 個警報分歧有 50 個改變成交。40,000 次選參與 6,700 條事後重播未支持更換基準。 |
+| [v1.9.5](trading_signal/v1.9.5/README.md) | 降低正則化能否改善績效？ | 歷史段配對年選出的 α＝0.01 在評估期未改善 ES95 或 Sharpe。 |
+| [v1.9.4](trading_signal/v1.9.4/README.md) | 換成微型合約報價後，損失金額模型是否有效？ | Amount4 未穩定勝過波動率基準，MCL 僅有 117 個共同交易日。 |
+| [v1.9.3](trading_signal/v1.9.3/README.md) | 交易單位與持倉資訊各有何影響？ | 分開估計整數口數與模型效果，保留四欄作比較。 |
+| [v1.9.2](trading_signal/v1.9.2/README.md) | 首單位 ΔES 能否改善加碼判斷？ | 兩期未出現穩定優勢，未採用擴充模型。 |
 | [v1.9.1](trading_signal/v1.9.1/README.md) | 持倉資訊與高波動預警能否降低尾部損失？ | 2020–2023 與 2024–2026 各測試 21 組策略。預先指定的聯合預警未穩定改善績效，擴充持倉特徵的結果仍待驗證。 |
 | [v1.9.0](trading_signal/v1.9.0/README.md) | 立即加倉與等待一天的價值有何差異？ | 固定時間切分比較 18 組策略，每日依機率調倉增加成本。 |
 | [v1.8.9](trading_signal/v1.8.9/README.md) | 機率能否辨識有利的進場機會？ | 比較 1、5、10、20 日預測，並分解各年與各市場的損益。 |
