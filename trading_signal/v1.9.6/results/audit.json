@@ -1,0 +1,18 @@
+{
+  "batch_count": 1950,
+  "max_recorded_gap_s": 28.583999999999833,
+  "seed": 20261202,
+  "prior_hashes": [
+    33,
+    25
+  ],
+  "draws_per_cell": 10000,
+  "paired_event_draws_per_block": 1675,
+  "refit_checks": 16,
+  "attempts": 40000,
+  "python": "3.14.3 (main, Feb 12 2026, 00:39:15) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "sklearn": "1.9.1"
+}
