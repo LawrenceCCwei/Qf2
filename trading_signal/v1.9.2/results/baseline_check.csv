@@ -1,0 +1,9 @@
+strategy,days,positions_equal,net_pnl_max_error,trading_cost_max_error,gross_pnl_max_error,period
+expand,731,True,0.0,0.0,0.0,main
+momentum,731,True,0.0,0.0,0.0,main
+pure,731,True,0.0,0.0,0.0,main
+usd_expand,731,True,0.0,0.0,0.0,main
+expand,1007,True,0.0,0.0,0.0,history
+momentum,1007,True,0.0,0.0,0.0,history
+pure,1007,True,0.0,0.0,0.0,history
+usd_expand,1007,True,0.0,0.0,0.0,history

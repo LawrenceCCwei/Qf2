@@ -1,0 +1,3 @@
+cutoff,checked_scores,checked_targets,future_factor,passed,period
+2025-06-16,1098,8784,1.17,True,main
+2021-12-30,1512,12096,1.17,True,history
