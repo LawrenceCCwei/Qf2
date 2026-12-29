@@ -1,6 +1,6 @@
 # Qf2 v1.8.7 — Trading Signal
 
-**狀態**：研究提案。參照 [v1.8.6 研究報告](../project_reports/v1.8.6/course_project_v1_8_6.md) 的方向、預測、成交與績效口徑。
+**狀態**：研究提案。參照 [v1.8.6 研究報告](../../project_reports/v1.8.6/course_project_v1_8_6.md) 的方向、預測、成交與績效口徑。
 
 ## 研究問題
 

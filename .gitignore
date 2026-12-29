@@ -2,3 +2,9 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 .deps/
+
+# Local presentations and replay caches
+*.pptx
+*.pkl
+*.pending
+trading_signal/v1.10.0/run/

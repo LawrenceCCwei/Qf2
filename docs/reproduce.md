@@ -1,0 +1,28 @@
+# 驗證與重現
+
+[專案首頁](../README.md) · [交易訊號研究](../trading_signal/README.md) · [Q95 研究存檔](../project_reports/README.md)
+
+## 已發布結果的離線驗證
+
+在儲存庫根目錄執行下列指令，核對已保存的結果。此步驟不下載行情或重新訓練。
+
+```sh
+python trading_signal/verify_published.py
+```
+
+驗證範圍為 v1.9.2 至 v1.9.6。v1.9.6 的 README 於 64d75fc 移除發布前的狀態文字，驗證程式接受原稿和該次修訂的兩個確切雜湊。原始交付清單未變更。完整重播另需[行情來源](../trading_signal/v1.9.4/data/sources.csv)及 [v1.9.4 清單](../trading_signal/v1.9.4/results/audit.json)所列相同快照。請自行取得有使用權的檔案，現行下載結果可能不同。未附原始行情、批次暫存或本機環境。v1.9.6 的 delivery.json 與 verification.json 保留原執行紀錄，公開版 checkpoint 已移除本機路徑。v1.9.2 的 run_manifest 記錄原始工作區，舊版換行、v1.8.8 說明文件及未在本輪呼叫的 v1.8 paired_inference 選用參數與遠端有差異。v1.9.6 的 RUNBOOK 的 verify.py、delivery.py 指令限原始工作目錄。
+
+## 早期實驗的執行順序
+
+Use Python 3.14 with the [tested dependencies](../project_reports/v1.3/requirements-stage2.txt). Select that environment as the Jupyter kernel. Open the desired notebook from the repository root or its version directory and run all cells. Each notebook writes to its own results directory. The new versions share the [frozen inputs](../project_reports/v1.3/manifest.json) and Stage 2 implementation in v1.3.
+
+```sh
+python -m pip install -r project_reports/v1.3/requirements-stage2.txt
+python project_reports/v1.8.6/separate_q95_experiment.py
+python trading_signal/v1.8.8/signal_backtest.py
+python trading_signal/v1.8.8/diagnostics.py
+python trading_signal/v1.8.9/study.py
+python trading_signal/v1.8.9/placebo.py
+python trading_signal/v1.9.0/research.py
+python trading_signal/v1.9.1/study.py
+```

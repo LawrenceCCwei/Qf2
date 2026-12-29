@@ -1,0 +1,38 @@
+# Q95 研究存檔
+
+[專案首頁](../README.md) · [交易訊號](../trading_signal/README.md) · [重現步驟](../docs/reproduce.md)
+
+## Q95 feature and model comparison (v1.8.6)
+
+This project tests whether forecasts of the 95th percentile of single-contract downside loss can reduce after-cost tail losses in a daily futures trend strategy. The 252-session signal sets direction. Risk forecasts adjust contract counts for Nasdaq-100, gold, and WTI crude oil.
+
+v1.8.6 tests a 63-session trend efficiency feature and linear quantile regression separately against the original 11-feature Q95 tree. In the three-market 10% risk-cap scenario, net ES95 was 0.883% for the original tree, 0.910% with trend efficiency, and 0.831% for the linear model. The revised ES95 averages exactly the worst 5% of observations with fractional weight at the cutoff. Maximum drawdown was 6.48% for the linear model and 5.46% for the original tree. All six adjusted ES95 difference intervals included zero. The tests reuse the 731 evaluation dates, and the original tree remains the primary specification.
+
+- [Research report](../project_reports/v1.8.6/course_project_v1_8_6.md)
+- [Experiment code](../project_reports/v1.8.6/separate_q95_experiment.py)
+- [Portfolio summary](../project_reports/v1.8.6/results/summary.csv), [paired ES95 inference](../project_reports/v1.8.6/results/es95_inference.csv), and [results and audits](../project_reports/v1.8.6/results)
+
+## Original Q95 comparison (v1.7.2)
+
+Compare machine-learning and rolling historical forecasts of the same downside loss in the whole-contract futures simulator. The primary, already studied 731-date sample had ES95 of 0.887% for ML Q95 and 0.993% for historical Q95. The paired 95% interval for their difference was [-0.194, -0.034] percentage points. The adjusted secondary comparison against EWMA remains inconclusive.
+
+- [Executed notebook](../project_reports/v1.7.2/course_project_ml_v1_7_2.ipynb) and [reviewed protocol](../project_reports/v1.7.2/course_project_ml_v1_7_2.md)
+- [Forecast scores](../project_reports/v1.7.2/results/forecast_scores.csv), [portfolio summary](../project_reports/v1.7.2/results/summary.csv), and [ES95 inference](../project_reports/v1.7.2/results/es95_inference.csv)
+- [Full ledger and audit outputs](../project_reports/v1.7.2/results) and [experiment implementation](../project_reports/v1.7.2/downside_experiment.py)
+
+## Research versions
+
+| Version | Contents |
+| --- | --- |
+| [v1.8.8-r2](../trading_signal/v1.8.8) | Probability-based entry filter and execution audit |
+| [v1.8.6](../project_reports/v1.8.6) | Independent trend efficiency and linear Q95 experiments |
+| [v1.8.5](../project_reports/v1.8.5) | Adverse variance share and short-term adverse move tests |
+| [v1.8.4](../project_reports/v1.8.4) | GARCH relative volatility feature experiment |
+| [v1.8.3](../project_reports/v1.8.3) | MLP Q95 architecture comparison |
+| [v1.8.2](../project_reports/v1.8.2) | Reconciled GARCH specification and tail attribution report |
+| [v1.8](../project_reports/v1.8) | GARCH Q95 benchmark and tail loss attribution |
+| [v1.7.2](../project_reports/v1.7.2) | Executed downside-quantile experiment, exposure matching, and order-to-fill audit |
+| [v1.7](../project_reports/v1.7/course_project_ml_improvement_v1_7.md) | The earlier proposal |
+| [v1.6](../project_reports/v1.6) | [Report](../project_reports/v1.6/course_project_v1_6.md), [executed notebook](../project_reports/v1.6/course_project_v1_6.ipynb), [EWMA/MLP blend results](../project_reports/v1.6/stage2_results/hybrid_risk_summary.csv), [risk-cap sensitivity](../project_reports/v1.6/stage2_results/portfolio_risk_cap_summary.csv), and [Extra Trees environment reproduction](../project_reports/v1.6/extra_trees_reproduction.py) |
+| [v1.3](../project_reports/v1.3) | [Stage 1 specification](../project_reports/v1.3/stage1.md), [assignment outline](../project_reports/v1.3/outline.md), [original Stage 2 notebook](../project_reports/v1.3/course_project_v1_3.ipynb), shared code, frozen data, and [research papers](../project_reports/v1.3/materials) |
+| [Earlier Qf2](../project_reports/before_v1.0/README.md) | Archived plans, v1.9 notebook, and v1.10 drawdown analysis |

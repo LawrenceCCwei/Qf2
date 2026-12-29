@@ -1,7 +1,7 @@
 # Qf2 v1.8.7 — 單口 Q95 交易訊號
 
 **修訂版**：v1.8.7-r2 · **狀態**：研究提案，尚未實作或回測  
-**回測基準**：[v1.8.6 研究報告](../project_reports/v1.8.6/course_project_v1_8_6.md)
+**回測基準**：[v1.8.6 研究報告](../../project_reports/v1.8.6/course_project_v1_8_6.md)
 
 ## 研究問題
 
@@ -37,7 +37,7 @@ $$
 
 預算在 $|n^0_{i,t}|\widetilde D_{i,t}>B_{i,y}$ 時壓低連續部位。若 $\widetilde D_{i,t}>B_{i,y}$，整數預算目標為零。若兩者相等且基準至少一口，預算允許一口。預測風險回落後，目標最高可回到趨勢基準。這是逐市場、持有一個預定收盤區間的**下單前估計**。實際虧損與組合 ES95 仍須由逐日帳本衡量。
 
-將連續目標交給[原模擬器](../project_reports/v1.3/stage2_backtest.py)處理向零取整、市場別及總名目限制、報價資格，以及該情境的組合風險上限，得到最終目標 $n^{\mathrm{target}}_{i,t}$。$n^{\mathrm{held}}_{i,t}$ 為 $t$ 收盤處理上一輪成交後的現倉：
+將連續目標交給[原模擬器](../../project_reports/v1.3/stage2_backtest.py)處理向零取整、市場別及總名目限制、報價資格，以及該情境的組合風險上限，得到最終目標 $n^{\mathrm{target}}_{i,t}$。$n^{\mathrm{held}}_{i,t}$ 為 $t$ 收盤處理上一輪成交後的現倉：
 
 $$
 \Delta n_{i,t}=n^{\mathrm{target}}_{i,t}-n^{\mathrm{held}}_{i,t}.
