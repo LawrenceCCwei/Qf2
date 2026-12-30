@@ -2,7 +2,7 @@
 
 已完成[研究程式](v1.8.8/signal_backtest.py)與[探索性回測](v1.8.8/README.md)。以下為本輪實驗規格。
 
-2026-12-28 修訂。[前版](archive/qf2_v1_8_8_trading_signal_proposal.md)的方向與風險預算規則沿用。這次加入獨立的機率校準、明確的門檻選擇程序和曝險對照。主情境為 NQ、GC、CL，年化下單風險上限 10%。研究問題是，在相近持倉風險下，ML 能否比 63 日動能確認提高淨 Sharpe，同時維持或降低組合淨 ES95？
+2026-12-28 修訂。[前版](https://github.com/LawrenceCCwei/Qf2/blob/9a2b20c47c49d23bf121b85a224bc41c13712d90/trading_signal/archive/qf2_v1_8_8_trading_signal_proposal.md)的方向與風險預算規則沿用。這次加入獨立的機率校準、明確的門檻選擇程序和曝險對照。主情境為 NQ、GC、CL，年化下單風險上限 10%。研究問題是，在相近持倉風險下，ML 能否比 63 日動能確認提高淨 Sharpe，同時維持或降低組合淨 ES95？
 
 ## 方向、風險上限與機率
 
@@ -17,7 +17,7 @@ $$
 
 11 欄包含標準化絕對價格變動、當日振幅、5／20 日波動比、21／63／252 日動能、平均振幅、三個市場指示及方向。前七欄以訓練期統計量標準化。線性模型分數為 $f_L=b+\beta^\top X$，提升樹分數為 $f_T=b_0+0.05\sum_{j=1}^{60}T_j(X)$。選定分數 $f$ 後，原始機率為 $\sigma(f)$，交易用機率為 $\sigma(af+c)$，其中 $\sigma(z)=1/(1+e^{-z})$。校準係數 $a,c$ 在獨立年度估計，未限制斜率正負。
 
-沿用[前一版預算定義](archive/qf2_v1_8_7_trading_signal_proposal_r2.md)。$B$ 是市場美元預算，$v$ 為 20 日單口美元波動，$q$ 是原樹校準後的標準化損失 Q95，$h$ 是當日處理成交後的帶符號現倉。省略市場與年度下標。
+沿用[前一版預算定義](https://github.com/LawrenceCCwei/Qf2/blob/9a2b20c47c49d23bf121b85a224bc41c13712d90/trading_signal/archive/qf2_v1_8_7_trading_signal_proposal_r2.md)。$B$ 是市場美元預算，$v$ 為 20 日單口美元波動，$q$ 是原樹校準後的標準化損失 Q95，$h$ 是當日處理成交後的帶符號現倉。省略市場與年度下標。
 
 $$
 K=\left\lfloor\min\left(|n^0|,\frac{B}{\max(vq,1\ \mathrm{USD/contract})}\right)\right\rfloor,

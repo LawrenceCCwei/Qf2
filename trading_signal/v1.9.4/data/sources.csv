@@ -1,4 +1,0 @@
-symbol,url,sha256,observations,first,last,no_volume
-MNQ,https://query1.finance.yahoo.com/v8/finance/chart/MNQ%3DF?period1=1546300800&period2=1795737600&interval=1d,efbf63f610176c09da173ba70eff0a1f06a90bc2ad0ebb705fc5a1f38e542316,1906,2019-05-03,2026-11-25,6
-MGC,https://query1.finance.yahoo.com/v8/finance/chart/MGC%3DF?period1=1546300800&period2=1795737600&interval=1d,71d4bc037db587434e4d00d9caf5bde38e199ee3263a26463f036ce3f5aea036,1990,2019-01-02,2026-11-25,118
-MCL,https://query1.finance.yahoo.com/v8/finance/chart/MCL%3DF?period1=1546300800&period2=1795737600&interval=1d,bcff57371f4f2df0f7ae26275b3e14d75ba31d868908f1699ff76490d75fc75c,0,,,0

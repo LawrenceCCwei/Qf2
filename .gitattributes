@@ -1,5 +1,3 @@
-project_reports/before_v1.0/nq_daily_ml/data/course_history/*.csv -text
-project_reports/before_v1.0/nq_daily_ml/data/course_history_v1.9/*.csv -text
 project_reports/v1.3/*.csv -text
 
 trading_signal/v*/README.md -text

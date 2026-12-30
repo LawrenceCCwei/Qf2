@@ -1,9 +1,0 @@
-period,mode,strategy,days,max_err
-history,fixed,Q,1007,0.0
-history,fixed,V,1007,0.0
-history,fixed,B1,1007,0.0
-history,fixed,P85,1007,0.0
-history,matched,Q,1007,0.0
-history,matched,V,1007,0.0
-history,matched,B1,1007,0.0
-history,matched,P85,1007,0.0
