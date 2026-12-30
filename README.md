@@ -4,6 +4,12 @@
 
 [代號與公式](docs/notation.md) · [最新研究 v1.10.0](trading_signal/v1.10.0/README.md) · [完整比較表](trading_signal/v1.10.0/results/effects.csv) · [驗證與重現](docs/reproduce.md)
 
+## 期末報告（45 分鐘）
+
+[完整簡報（32 頁，PPTX）](trading_signal/v1.8.8/presentation/Qf2_Final_45min.pptx) · [45 分鐘報告流程](docs/final_presentation_guide.md) · [中文研究報告](trading_signal/v1.8.8/course_report_v1_8_8.md)
+
+涵蓋 v1.7.2、v1.8.6、v1.8.8 與 v1.10.0 的研究成果、公式、策略圖表及實證限制。
+
 ## 研究方法
 
 固定趨勢方向和依單口損失第 95 百分位（Q95）計算的風險預算，交易微型那斯達克期貨 MNQ 與微型黃金期貨 MGC。B1 以模型預測加碼的額外尾部損失，V 使用單口美元波動率預警。兩組共用成交時序與單邊 5 bps 成本。
