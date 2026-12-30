@@ -109,11 +109,10 @@ def main():
         p = markets[markets.year.eq(year)].groupby("strategy").net_return_contribution_pp.sum()
         a = annual[annual.year.eq(year)].set_index("strategy").net_return_pct
         np.testing.assert_allclose(p.reindex(a.index), a, atol=1e-8)
-    annual.to_csv(RESULTS / "annual_diagnostics.csv", index=False, float_format="%.6f")
-    markets.to_csv(RESULTS / "market_contributions.csv", index=False, float_format="%.6f")
-    opportunities.to_csv(RESULTS / "entry_opportunities.csv", index=False, float_format="%.6f")
+    annual.to_csv(RESULTS / "annual_diagnostics.csv", index=False, float_format="%.6f", lineterminator="\n")
+    markets.to_csv(RESULTS / "market_contributions.csv", index=False, float_format="%.6f", lineterminator="\n")
+    opportunities.to_csv(RESULTS / "entry_opportunities.csv", index=False, float_format="%.6f", lineterminator="\n")
 
 
 if __name__ == "__main__":
     main()
-
