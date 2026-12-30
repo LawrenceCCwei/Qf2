@@ -168,5 +168,13 @@ ML 組最後領先 6.91 個百分點，當中 6.87 點來自最後 40 日空倉�
 
 本次修訂使用 OpenAI Codex 協助整理版本、重跑回測、核對帳本、編寫圖表程式及修訂文字與 HTML 簡報。門檻敏感度程式由授課老師提供，調整輸出路徑與驗證後沿用。
 
-- **張哲維**負責研究問題與交易訊號設計，討論如何將獲利機率與年度門檻轉為開倉、加碼及減倉規則，規劃動能對照、預測能力檢查與風險配平，判讀取整、空倉與尾損對結論的影響，並統整本次修訂。
-- **楊皓鈞**整理 [v1.8.8 課程報告及年度、市場與進場機會診斷](https://github.com/LawrenceCCwei/Qf2/commit/c7efb6781b4254ed1b0565e1dd2215335a8cfa6f)，補充[訊號公式與成交例子](https://github.com/LawrenceCCwei/Qf2/commit/9f63eee7f121c0b35b79207b48de90d57c0dd4cc)、[尾損與累計績效圖](https://github.com/LawrenceCCwei/Qf2/commit/b0bc88936985b9a749032b2ca1a7c91e591a4670)，整合原版期末簡報與[中文講稿及彩排流程](https://github.com/LawrenceCCwei/Qf2/commit/f65231affc80373b3a0ad8c3fd6ccaad764d35bb)。
+| 工作項目 | 楊皓鈞 | 張哲維 |
+|---|---|---|
+| 研究設計（Research Design） | 共同參與 | 共同參與 |
+| 資料處理與特徵工程（Data Processing & Feature Engineering） | — | 負責 |
+| 模型與策略開發（Model & Strategy Development） | — | 負責 |
+| 回測與風險分析（Backtesting & Risk Analysis） | — | 負責 |
+| 結果解讀與驗證（Result Interpretation & Validation） | 結果解讀 | 結果解讀與驗證 |
+| 文件撰寫與簡報（Documentation & Presentation） | 共同參與 | 共同參與 |
+
+兩人共同設計研究、解讀績效差異並製作報告與簡報。楊皓鈞整理年度與市場別結果，以交易實例、績效圖表和中文講稿說明研究發現。張哲維處理行情資料、建立模型特徵，將獲利機率與年度門檻轉為開倉及加碼規則，並以逐日帳本驗證空倉、整數口數與風險曝險對績效的影響。
