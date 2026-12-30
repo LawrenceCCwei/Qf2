@@ -11,84 +11,93 @@ def table(head,*rows):
     return '<table>'+cells(head,'th')+''.join(cells(r,'td') for r in rows)+'</table>'
 def chart(name,alt):
     return f'<img alt="{alt}" src="data:image/png;base64,{b64encode((R/name).read_bytes()).decode()}">'
-def slide(title,body,lesson,notes):
+
+from mathparts import math_page, bundle, STYLE, SCRIPT
+def slide(title,body,lesson):
     i=len(slides)+1
-    slides.append(f'<section id="s{i}"><header>QUANTITATIVE FINANCE II　 /　 FUTURES　 ·　 v1.8.8 <b>{i:02}</b></header><h1>{title}</h1><article>{body}</article><footer>{lesson}</footer><aside lang="zh-Hant">{notes}</aside></section>')
+    if i==1:
+        body=lines('<strong>6.87 <small>of 6.91 percentage points</small></strong>','Nearly the entire lead came in the last 40 sessions. The machine learning (ML) strategy held no positions while momentum lost money.')
+    if i==2:
+        body=chart('cumulative_gap.png','Daily ML minus momentum profit in percentage points')
+    if i==20:
+        body='<div class="pair">'+body+'<div><h2>Reading the dotted line</h2><p>On the diagonal, forecast and observed win rates agree.</p><p>In one calibrated group the model predicted <b>45.0%</b>. The observed rate was <b>54.4%</b>.</p></div></div>'
+    if i==21:
+        body=chart('threshold_sweep.png','Net Sharpe by annual cutoff. The original pair is outlined.')
+        lesson='57 of 81 pairs beat momentum. Sharpe ranged from 0.38 to 1.27. The original rule scored 1.240.'
+    if i==23:lesson='All risk gaps exceeded 0.25 pp. ML minus momentum Sharpe was +0.515 (95% interval −0.138 to +1.361).'
+    if i==25:body=lines('ML was flat when momentum lost 6.87 percentage points.','Trade ranking was near chance (AUC 0.492).','The Sharpe ratio varied with the cutoff, and risk differed across strategies.')
+    chapter=next(t for k,t in [(4,'The performance gap'),(6,'Research design'),(10,'Position sizing'),(16,'Entry decisions'),(20,'Performance and forecasts'),(24,'Sensitivity and risk'),(25,'Conclusion')] if i<=k)
+    title,body,lesson=math_page(i,title,body,lesson)
+    slides.append(f'<section id="s{i}"><header>QF II　 /　 {chapter} <b>{i:02}　/　25</b></header><h1>{title}</h1><article>{body}</article><footer>{lesson}</footer></section>')
 def lines(*items):
     return ''.join('<p>'+x+'</p>' for x in items)
 
-slide('Can machine learning improve entry timing?',
+
+slide('Can machine learning<br>improve entry timing?',
       lines('<strong>6.87 of the 6.91 percentage points</strong>','of the machine learning strategy’s lead came in the final 40 trading days. It held no positions while 63-day momentum lost money.'),
-      '楊皓鈞　 /　 張哲維　　　　 2 January 2024 – 25 November 2026',
-      '先問一個問題。如果策略最後領先將近七個百分點，但領先幾乎都出現在沒有交易的時候，這能證明模型懂得選時嗎？今天從實際帳本回推答案。')
+      '楊皓鈞　 /　 張哲維　　　　 2 January 2024 – 25 November 2026')
 slide('The lead emerged in the final 40 days',chart('cumulative_gap.png','Cumulative ML minus momentum net profit in percentage points'),
-      'The gap was just 0.045 percentage points on 30 September 2026.',
-      '縱軸是兩組累計淨損益差除以初始資金，單位為百分點。曲線向上只代表相對績效改善。先看二月垂直線，再看九月底接近零的位置。最後橘色區間的上升全部來自動能組虧損。')
+      'The gap was just 0.045 percentage points on 30 September 2026.')
 slide('Nasdaq futures drove most of the late gap',table('1 Oct – 25 Nov 2026|Nasdaq-100|Gold|WTI crude|Total','ML filter|0.000|0.000|0.000|0.000','63-day momentum|−6.191|0.000|−0.678|−6.869'),
-      'Net contributions in percentage points of the initial $1 million, after trading costs.',
-      '這四十天那斯達克占動能損失約九成。黃金兩組都沒有曝險。這個分解說明領先來自哪個市場，但無法告訴我們模型事前辨識了下跌，還是長期不交易剛好避開損失。')
+      'Net contributions in percentage points of the initial $1 million, after trading costs.')
+slide('The cutoff date changes the picture',table('Through 2026|ML filter|Momentum|ML lead','26 February|20.142%|18.289%|+1.853 pp','30 September|20.142%|20.097%|+0.045 pp','25 November|20.142%|13.229%|+6.914 pp'),'Momentum first caught up, then fell behind. ML held no positions after the February exit.')
 slide('Overview',lines('What is common to all four strategies?','How does a forecast change the next order?','Can the classifier rank profitable trades?','Does the result survive changes to the probability threshold?'),
-      'We compare timing rules while tracking the risk each strategy actually took.',
-      '接下來先拆解從趨勢到交易的過程，再回到績效表。判斷模型要同時看預測品質、曝險、門檻敏感度與區間估計。')
+      'We compare timing rules while tracking the risk each strategy actually took.')
 slide('Background and market data',table('Market|Yahoo Finance series|Contract','Nasdaq-100|NQ=F|E-mini Nasdaq-100','Gold|GC=F|COMEX Gold','Crude oil|CL=F|WTI Crude Oil')+lines('731 trading days. Each strategy starts flat with $1 million.'),
-      'Continuous prices can include roll gaps. The simulation omits explicit rolls and their costs.',
-      '使用保存的 Yahoo 連續期貨日線，沒有逐月換倉。不同月份合約的價差可能被當成損益，因此不能把帳本直接等同實盤。測試資料曾用於專案開發，無法視為全新留出樣本。')
-slide('The 252-day trend sets direction',lines('For each market, D is the price change over 252 observations times the dollar value of one point. Set s = sign(D).','<em>a = (s / σ) × |tanh(D / (σ√252))|</em>','<em>Candidate contracts = 0.12 × capital × a / √(252 aᵀΣa)</em>','σ is daily dollar volatility per contract. Σ is the covariance matrix of dollar changes across markets.'),
-      'The 12% annual risk target applies before contract and portfolio limits.',
-      '先用價格差乘上合約乘數，再看正負號。波動愈高，相同趨勢下未縮放口數愈少。使用近六十日、至少四十五筆完整變動，單口波動下限為二十五美元。三市場再一起縮放，分母為零時不持倉。')
-slide('A separate tree sets the loss budget limit',lines('Q95 is the estimated 95th percentile of a one-contract loss. The tree predicts a standardized loss. Multiplying by 20-day dollar volatility gives the dollar estimate q.','<em>K = floor( min( |candidate contracts|, B / max(q, $1) ) )</em>','B is a multiple of the calibration sample’s 95th percentile of dollar losses. K is the maximum whole contract count before portfolio limits.'),
-      'All four strategies share this loss model.',
-      '單口損失用方向乘價格變動、乘合約乘數再變號，除以二十日單口波動。分位數樹最多六十輪，葉數在七與十五中依驗證損失選擇，每葉至少八十筆。用校準殘差修正。預算倍率依序為一點五、二點五與三。')
+      'Continuous prices can include roll gaps. The simulation omits explicit rolls and their costs.')
+slide('The 252-day trend sets direction','',
+      'The 12% annual risk target applies before contract and portfolio limits.')
+slide('A separate tree sets the loss budget limit','',
+      'All four strategies share this loss model.')
+slide('How two proposed contracts become one','','One contract fits the loss budget. The entry rule still has to approve it.')
 slide('Four ways to handle a proposed increase',table('Strategy|Rule','Q95 alone|Accept the contract limit K.','63-day momentum|Require the 63-day move to agree with the trend.','ML filter|Require a valid forecast at or above the annual threshold.','Fixed scaling|Multiply continuous size by a fixed factor before rounding.'),
-      'An entry filter may block increases. Reductions and exits remain possible.',
-      '動能法檢查六十三日與二百五十二日方向是否一致。ML 檢查預測機率。兩者都只過濾新增部位，方向仍由原趨勢提供。固定縮倉沒有預測，作用是檢查少承擔風險能否解釋結果。')
+      'Notional caps are 75% per market and 150% in total. Planned annual portfolio risk is capped at 10%.')
 slide('What does the classifier predict?',table('Time|Action','Close t|Compute features and the trend direction s.','Close t + 1|Enter one contract if eligible.','Close t + 2|Exit and deduct costs on both sides.')+lines('<em>Y = 1 if s × multiplier × price change exceeds both costs, else 0</em>'),
-      'Each side costs 5 basis points of traded notional, subject to the notional floor.',
-      '這是建立標籤的假想往返交易。決策當天尚未知道後兩個收盤價，只有完成後才能用於訓練。實際策略看的是目標與現倉的差額，可以持續持倉，不會每天固定進出。')
-slide('From eleven inputs to a probability',lines('Inputs include price moves, ranges, a volatility ratio, momentum over 21, 63 and 252 days, market identifiers and trend direction.','<em>Logistic score = b + βᵀX</em>','<em>Tree score = b₀ + 0.05 × sum of 60 shallow trees</em>','<em>Calibrated probability = 1 / (1 + exp(−(a × score + c)))</em>'),
-      'Validation log loss selects the model. A separate year estimates a and c.',
-      '線性模型用係數加總，樹模型逐輪加總深度最多二的樹，最後再做 Platt 校準。校準斜率可以是負值，代表原分數的排序被反轉。線性模型分別輸入動能和方向，沒有直接提供兩者一致的交互項。')
+      'Each side costs 5 basis points of traded notional, subject to the notional floor.')
+slide('From eleven inputs to a probability','',
+      'Validation log loss selects the model. A separate year estimates a and c.')
 slide('The annual rule uses only earlier observations',table('Test|Fit through|Select|Calibrate|Set limits|Model|Cutoff','2024|2020|2021|2022|2023|Logistic|46.883%','2025|2021|2022|2023|2024|Tree|0%','2026|2022|2023|2024|2025|Logistic|50.024%'),
-      'The settings are fixed within each test year. Positions carry across years.',
-      '配對年將零及預測機率第十至八十百分位列為候選，要求開倉機會覆蓋率至少三成且尾損不高於純 Q95，再按夏普、成本與覆蓋率排序。二〇二五年有效機率全部放行，二〇二六年校準斜率為負 0.181。')
-slide('A crude oil signal on 1 October 2026',table('Decision input|Observed value','Current position|Flat','Trend and contract limit|Long, at most one contract','63-day momentum|Agrees with the long trend','ML probability vs. cutoff|49.681% below 50.024%','ML order for the next close|No purchase'),
-      'The trend allowed a long position. The probability filter blocked it.',
-      '直接對照逐筆決策表。若已有同向三口而上限五口，未通過時最多維持三口。若上限降到兩口，必須減到兩口。反手時可以平掉舊方向。單一市場名目上限為七成五，總名目一點五倍，下單時組合年化風險上限百分之十。')
+      'The settings are fixed within each test year. Positions carry across years.')
+slide('Three markets, one entry on 2 January 2024',table('Market|Direction|Win forecast|Cutoff|Next close','Nasdaq-100|Long|47.262%|46.883%|Long 1','Gold|Long|46.836%|46.883%|Flat','WTI crude|Short|46.630%|46.883%|Flat'),'Momentum agreed with all three trends. The ML filter accepted only Nasdaq futures.')
+slide('A crude oil signal on 1 October 2026','',
+      'The trend allowed a long position. The probability filter blocked it.')
 slide('Why the ML strategy stayed flat',table('26 Feb – 24 Nov 2026|Eligible days with K ≥ 1|Passed ML cutoff','Nasdaq-100|27|0','Gold|0|0','WTI crude|75|0'),
-      'The final position closed on 26 February 2026. The portfolio ended 190 consecutive days flat.',
-      '二月二十五日是最後一個收盤後有部位的日期。隔日平倉仍計入損益。表格計算決策日的候選資格，不要求純 Q95 有額外加碼空間。黃金全年二百二十七天上限都為零。這裡的合計是一百零二個市場日，並非一百零二筆成交。')
-slide('ML had the highest Sharpe at lower risk',table('Strategy|Net profit|Daily ES95|Annual risk|Sharpe|Drawdown','Q95 alone|10.71%|1.044%|4.94%|0.573|9.62%','Momentum|13.23%|1.015%|4.73%|0.725|7.20%','ML filter|20.14%|0.876%|3.94%|1.240|5.88%','Fixed scaling|11.57%|0.633%|3.08%|0.911|5.28%'),
-      'Net profit and daily ES95 use initial capital. ES95 averages losses in the worst 5% of days.',
-      'ES95 是最差百分之五交易日的平均損失，七百三十一日對應三十六點五五日。夏普是日淨損益均值除以樣本標準差乘根號二百五十二。風險是成交後部位用決策時共變異數算出的年化預估值。最大回撤以權益高點為基準。')
+      'The final position closed on 26 February 2026. The portfolio ended 190 consecutive days flat.')
+slide('ML had the highest Sharpe and took less risk than momentum',table('Strategy|Net profit|Daily ES95|Annual risk|Sharpe|Drawdown','Q95 alone|10.71%|1.044%|4.94%|0.573|9.62%','Momentum|13.23%|1.015%|4.73%|0.725|7.20%','ML filter|20.14%|0.876%|3.94%|1.240|5.88%','Fixed scaling|11.57%|0.633%|3.08%|0.911|5.28%'),
+      'Net profit and daily ES95 use initial capital. ES95 averages losses in the worst 5% of days.')
+slide('The largest annual gap came in a losing year',table('Year|ML net|Momentum net|ML flat days|Momentum flat days','2024|+8.40%|+6.41%|33 / 252|5 / 252','2025|+14.30%|+14.17%|0 / 252|4 / 252','2026 to 25 Nov|−2.56%|−7.35%|190 / 227|124 / 227'),'In 2026 the ML strategy took 0.66% average annual risk versus 2.33% for momentum.')
 slide('The classifier ranked trades near chance',table('1,989 labeled market-days|AUC|Brier score','Raw forecast|0.508|0.25028','Calibrated forecast|0.492|0.25172','Constant within each year|—|0.25182')+lines('An AUC of 0.5 corresponds to random ranking. Lower Brier scores mean smaller squared probability errors.'),
-      'The calibrated forecast barely improved on the annual base rate.',
-      '資料來自 v1.8.9 的單日診斷。基準使用各校準年全市場勝率。校準後的 Brier 僅略低於常數，還高於原始預測。這是分類器本身的證據，不能用策略夏普取代。')
+      'The calibrated forecast barely improved on the annual base rate.')
 slide('Calibration and the holding period',chart('calibration.png','Raw and calibrated probabilities versus observed win rates'),
-      'The forecast covers one day. An ML position lasted 20.7 days on average.',
-      '每組依預測值分為八組。線越貼近對角線，預測與實際頻率越一致。首日虧損仍可能在後續趨勢中回補。這個標籤無法告訴我們整段交易的勝率或獲利幅度。')
+      'The forecast covers one day. An ML position lasted 20.7 days on average.')
 slide('Changing the cutoffs changed the result',chart('threshold_sweep.png','Sharpe under 81 threshold combinations with published pair outlined'),
-      'Sharpe ranged from 0.38 to 1.27. The original rule produced 1.240.',
-      '老師提供的程式固定二〇二五年的零門檻，另外兩年各九個候選交叉重播。橘框是原設定。八十一組中五十七組高於動能，中位數為 1.039。資料相同且彼此相依，不能視為八十一次獨立驗證，更不能回頭選最佳參數。')
+      'Sharpe ranged from 0.38 to 1.27. The original rule produced 1.240.')
+slide('Higher cutoffs sometimes made no difference',table('2026 cutoff|Sharpe|Annual risk|Position changes','49.489%|0.625|4.558%|180','49.774%|1.020|4.323%|168','49.920%|1.238|3.948%|162','50.024% (original)|1.240|3.937%|160','50.291%|1.240|3.937%|160'),'The 2024 cutoff stays at 46.883%. Every row uses the same 731 days.')
 slide('Tail loss depends on the comparison',table('ML minus benchmark|Daily ES95 gap|95% interval (pp)|Risk gap','Momentum|−0.139 pp|[−0.353, +0.016]|−0.79 pp','Fixed scaling|+0.243 pp|[+0.012, +0.491]|+0.86 pp','Q95 alone|−0.168 pp|[−0.378, −0.014]|−1.00 pp'),
-      'Risk gaps exceeded 0.25 pp. The Sharpe gap vs. momentum was +0.515 (95% interval −0.138 to +1.361).',
-      '固定參數後以二十日循環區塊配對抽樣一萬次。相對動能的夏普差為正 0.515，區間負 0.138 到正 1.361，和尾損差一樣都跨零。其餘兩個尾損區間沒有跨零，但方向相反，且承擔的風險都不同。')
-slide('Rounding weakened the fixed scaling control',lines('In 2024, the fixed strategy multiplied each continuous proposal by 0.6 before rounding.','<strong>1.4 × 0.6 = 0.84 → 0 contracts</strong>','Without scaling, the same proposal allowed one contract. With scaling, the strategy stayed flat.'),
-      'Average estimated risk in 2024 was 1.64% for fixed scaling and 5.59% for ML.',
-      '這是示意口數。小部位縮放後，持倉可能直接消失。固定縮倉原本希望模擬相近風險，實際上卻產生了更大的曝險落差，不能將較低的尾損全歸功於擇時。')
+      'Risk gaps exceeded 0.25 pp. The Sharpe gap vs. momentum was +0.515 (95% interval −0.138 to +1.361).')
+slide('Rounding weakened the fixed scaling control','',
+      'Average estimated risk in 2024 was 1.64% for fixed scaling and 5.59% for ML.')
 slide('Conclusion',lines('Almost the entire lead came while the ML strategy was flat and momentum lost money.','The classifier ranked trades near chance. The observed Sharpe depended on the threshold and the strategies took different risks.'),
-      'These results do not establish an ML timing advantage.',
-      '回到開頭的問題。空倉避開損失是帳本事實，至於模型是否具備可重複的進場選時能力，這些資料還無法證明。')
+      'These results do not establish an ML timing advantage.')
 html="""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Qf2 · Futures entry timing</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#10283b;background:#10283b;font:2.05cqw/1.4 Arial,'Microsoft JhengHei',sans-serif}main{container-type:inline-size;margin:auto;width:min(100vw,177.7778dvh)}section{display:none;background:white;aspect-ratio:16/9;padding:3cqw 5cqw 4cqw;position:relative}section.active{display:flex;flex-direction:column}
-header{font-size:1.18cqw;color:#00695e;letter-spacing:.09em;font-weight:bold}header b{float:right}h1{font-size:3.56cqw;line-height:1.15;margin:1.25cqw 0}article{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:1.4cqw}p{margin:0}strong{font-size:4cqw;color:#007568}em{font:2.2cqw Georgia;color:#00695e}table{border-collapse:collapse;font-size:1.75cqw}td,th{padding:1cqw;text-align:right;border-bottom:1px solid #bfd2d9}th{text-align:right;background:#10283b;color:white}td:first-child,th:first-child{text-align:left}img{min-height:0;object-fit:contain;max-width:100%;height:100%}footer{color:#00695e;font-weight:bold;font-size:1.65cqw;margin-top:1.2cqw}aside{display:none;position:absolute;background:#10283bf5;color:white;inset:auto 4% 7%;padding:2cqw;font-size:1.8cqw}body.notes aside{display:block}nav{position:fixed;bottom:.15rem;right:.4rem}button{border:0;background:#10283b;color:white;font-size:14px;padding:4px 11px;cursor:pointer}section:first-child{background:#10283b;color:white}section:first-child header,section:first-child footer,section:first-child strong{color:#75dbcc}
-@page{size:16in 9in;margin:0}@media print{main{width:100%}section{display:flex;flex-direction:column;break-after:page}nav,body.notes aside{display:none}body{print-color-adjust:exact}}
-</style><main>"""+''.join(slides)+"""</main><nav><button onclick="go(i-1)" aria-label="Previous">←</button><button onclick="notes()">N · 講稿</button><button onclick="go(i+1)" aria-label="Next">→</button></nav>
+header{font-size:1.18cqw;color:#00695e;letter-spacing:.09em;font-weight:bold}header b{float:right}h1{font-size:3.56cqw;line-height:1.15;margin:1.25cqw 0}article{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:1.4cqw}p{margin:0}strong{font-size:4cqw;color:#007568}em{font:2.2cqw Georgia;color:#00695e}table{border-collapse:collapse;font-size:1.75cqw}td,th{padding:1cqw;text-align:right;border-bottom:1px solid #bfd2d9}th{text-align:right;background:#10283b;color:white}td:first-child,th:first-child{text-align:left}img{min-height:0;object-fit:contain;max-width:100%;height:100%}footer{color:#00695e;font-weight:bold;font-size:1.65cqw;margin-top:1.2cqw}nav{position:fixed;bottom:.15rem;right:.4rem}button{border:0;background:#10283b;color:white;font-size:14px;padding:4px 11px;cursor:pointer}section:first-child{background:#10283b;color:white}section:first-child header,section:first-child footer,section:first-child strong{color:#75dbcc}
+@page{size:16in 9in;margin:0}@media print{main{width:100%}section{display:flex;flex-direction:column;break-after:page}nav{display:none}body{print-color-adjust:exact}}
+body{font-size:2cqw}main{margin-top:max(0px,calc((100dvh - 56.25vw)/2))}section{padding:2.8cqw 5cqw 3.9cqw}header{text-transform:uppercase;font-size:1.25cqw}h1{font-size:3.47cqw;letter-spacing:-.038em}article{line-height:1.38;gap:1.7cqw}header b{font-variant-numeric:tabular-nums}footer{font-size:1.66cqw;line-height:1.24}table{font-size:1.86cqw;font-variant-numeric:tabular-nums}td,th{padding:1.05cqw .85cqw}th{font-size:1.64cqw}#s3 tr:last-child,#s4 tr:last-child,#s14 tr:nth-child(2),#s17 tr:nth-child(4),#s18 tr:last-child,#s19 tr:nth-child(3),#s22 tr:nth-child(5){background:#def4ef;color:#005b52;font-weight:700}#s1 h1{max-width:87%;font-size:4.3cqw}#s1 strong{display:block;font-size:8cqw;letter-spacing:-.045em;line-height:1}#s1 small{font-size:3cqw;letter-spacing:-.025em}#s1 article{max-width:95%}.eq{font:2.73cqw Georgia,serif;color:#006457;text-align:center;padding:.75cqw 0}.frac{display:inline-flex;flex-direction:column;vertical-align:middle;font-size:.94em;line-height:1.32}.frac span:first-child{border-bottom:.14cqw solid currentColor}.frac span{padding:0 .45cqw}sup,sub{font-size:.58em}.pair{display:grid;height:100%;grid-template-columns:54% 44%;align-items:center;gap:2%;min-height:0;grid-template-rows:100%}.pair h2{font-size:2.35cqw}.pair p{margin:1.6cqw 0}.pair b{color:#00695e}#s21 img{width:100%;object-fit:contain}#s21 h1,#s2 h1{margin:.7cqw 0}#s25 article p{font-size:2.4cqw}#clock{font:1.3cqw monospace;background:#10283b;color:#75dbcc}nav{background:#10283b;display:flex;align-items:center}button{font-size:clamp(10px,1.05cqw,16px)}@media print{main{margin:0}nav{display:none}}
+
+#s17 h1{font-size:3.05cqw}#s21 article{margin:0 -2cqw}#s12 .eq sub{vertical-align:sub}#s12 .eq sup{vertical-align:super}#s10 td+td,#s11 td+td,#s10 th+th,#s11 th+th{text-align:left}#s10 td:first-child{width:25%}#s5 article p{font-size:2.5cqw;border-bottom:1px solid #ccdcdf;padding-bottom:1.1cqw}</style>"""+bundle()+"<style>"+STYLE+"""</style><main>"""+''.join(slides)+"""</main><nav><button onclick="full()">F · 全螢幕</button><output id="clock"></output><button onclick="timer()">T · 計時</button><button onclick="go(i-1)" aria-label="Previous">←</button><button onclick="go(i+1)" aria-label="Next">→</button></nav>
 <script>
+"""+SCRIPT+"""const stops=[84, 183, 265, 371, 450, 539, 646, 773, 879, 994, 1093, 1201, 1311, 1417, 1530, 1631, 1756, 1858, 1954, 2053, 2155, 2246, 2373, 2459, 2520];
+let started=null,spent=0,enabled=false;
+function tick(){if(!enabled)return;let t=Math.floor((spent+(started===null?0:performance.now()-started))/1000);
+const f=x=>String(Math.floor(x/60)).padStart(2,'0')+':'+String(x%60).padStart(2,'0');
+let box=document.getElementById('clock');box.textContent=(started===null?'暫停 ':'已講 ')+f(t)+' / 本頁結束 '+f(stops[i]);box.style.color=t>stops[i]?'#ffbc8f':'#75dbcc'}
+function timer(){document.querySelector('nav').classList.add('running');enabled=true;if(started===null)started=performance.now();else{spent+=performance.now()-started;started=null}tick()}
+setInterval(tick,300);
 const pages=[...document.querySelectorAll('section')];let i=0;
-function go(j){pages[i].classList.remove('active');i=Math.min(pages.length-1,Math.max(0,j));pages[i].classList.add('active');history.replaceState(null,'','#s'+(i+1))}
-function notes(){document.body.classList.toggle('notes')}
+function go(j){pages[i].classList.remove('active');i=Math.min(pages.length-1,Math.max(0,j));pages[i].classList.add('active');tick();history.replaceState(null,'','#s'+(i+1))}
 go((parseInt(location.hash.slice(2))||1)-1);
-onkeydown=e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(i+1)}if(['ArrowLeft','PageUp'].includes(e.key))go(i-1);if(e.key==='Home')go(0);if(e.key==='End')go(pages.length-1);if(e.key.toLowerCase()==='n')notes()};
+onkeydown=e=>{if(e.ctrlKey||e.altKey||e.metaKey)return;if(e.key.toLowerCase()==='f')full();if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(i+1)}if(['ArrowLeft','PageUp'].includes(e.key))go(i-1);if(e.key.toLowerCase()==='t')timer();if(e.key.toLowerCase()==='r'){started=null;spent=0;enabled=false;document.querySelector('nav').classList.remove('running');document.getElementById('clock').textContent=''}if(e.key==='Home')go(0);if(e.key==='End')go(pages.length-1);};
 </script></html>"""
 (HERE/'course.html').write_text(html,encoding='utf8')

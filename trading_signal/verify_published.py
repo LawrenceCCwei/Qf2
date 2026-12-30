@@ -111,7 +111,12 @@ def verify_files():
             if ':' not in link:
                 check((p.parent/unquote(link.split('#')[0])).exists(),f'{p} -> {link}')
     deck=(V/'presentation/course.html').read_text(encoding='utf8')
-    check(deck.count('<section id=')==deck.count('<aside ')==20,'slide or notes count')
+    check(deck.count('<section id=')==25,'slide count')
+    for file in ['course.html','build.py','mathparts.py']:
+        content=(V/'presentation'/file).read_text(encoding='utf8')
+        check(not any(tag in content for tag in ('<aside','notes()', '講稿','rehearsal.md')), 'private content in '+file)
+    check(deck.count('<div class="formula">') >= 25 and 'katex.render(' in deck, 'math content')
+    check('data:font/woff2;base64,' in deck and 'url(fonts/' not in deck, 'offline fonts')
     for img in ['cumulative_gap.png','calibration.png','threshold_sweep.png']:
         check(base64.b64encode((R/img).read_bytes()).decode() in deck,img)
     check('src="http' not in deck and '<link ' not in deck,'external asset')
@@ -122,4 +127,4 @@ def verify_files():
 if __name__=='__main__':
     verify_signals(verify_accounts())
     verify_files()
-    print('PASS: 4 strategies, 731 days, 1,989 labels, 81 pairs, 20 slides and local links.')
+    print('PASS: 4 strategies, 731 days, 1,989 labels, 81 pairs, 25 slides and local links.')

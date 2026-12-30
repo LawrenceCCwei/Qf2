@@ -41,7 +41,7 @@ def attribution():
     ax.text(last,.98,'Last ML position   \n25 Feb 2026   ',ha='right',va='top',transform=ax.get_xaxis_transform(),color=TEAL)
     for i,dy in [(-41,-32),(-1,12)]:
         v=series.gap_pp.iloc[i]
-        ax.annotate(f'{idx[i]:%d %b}  {v:+.2f} pp', (idx[i],v),xytext=(-8,dy),textcoords='offset points',ha='right',color=RED,weight='bold')
+        ax.annotate(f'{idx[i]:%d %b}  {v:+.3f} pp', (idx[i],v),xytext=(-30 if i==-41 else -8,dy),textcoords='offset points',ha='right',color=RED,weight='bold')
     ax.margins(y=.29)
     ax.set_title('ML minus 63-day momentum                                 Final 40 sessions shaded',loc='left',pad=12)
     fig.savefig(OUT/'cumulative_gap.png',dpi=160)
@@ -56,15 +56,15 @@ def sensitivity():
     r,c = t.index.get_loc(chosen[2024]),t.columns.get_loc(chosen[2026])
     np.testing.assert_allclose(t.iloc[r,c],perf.ML)
     assert t.shape==(9,9) and t.notna().all().all() and chosen[2025]==0
-    fig, ax=plt.subplots(figsize=(10.8,5.4),layout='constrained')
+    fig, ax=plt.subplots(figsize=(12.5,5.5),layout='constrained')
     ax.imshow(t,aspect='auto',cmap='BrBG',norm=matplotlib.colors.TwoSlopeNorm(perf.Momentum63,vmin=.35,vmax=1.35))
     for (i,j),v in np.ndenumerate(t.values):
         ax.text(j,i,f'{v:.2f}',ha='center',va='center',color='white' if v<.51 or v>1.09 else NAVY)
-    ax.set_xticks(range(9),labels=[f'{x:.3%}' for x in t.columns],fontsize=10)
-    ax.set_yticks(range(9),labels=[f'{x:.3%}' for x in t.index],fontsize=10)
+    ax.set_xticks(range(9),labels=[f'{x:.3%}' for x in t.columns],fontsize=12)
+    ax.set_yticks(range(9),labels=[f'{x:.3%}' for x in t.index],fontsize=12)
     ax.add_patch(Rectangle((c-.48,r-.48),.96,.96,fill=False,ec='#ff6530',lw=3))
     ax.set(xlabel='2026 probability threshold',ylabel='2024 probability threshold')
-    ax.set_title('Net Sharpe    /    Orange outline = published rule    /    Momentum = 0.725',pad=10)
+    ax.set_title('Net Sharpe      •      Original cutoffs outlined in orange      •      Momentum 0.725',pad=10)
     fig.savefig(OUT/'threshold_sweep.png',dpi=160)
     plt.close(fig)
     print('Above momentum:',(t>perf.Momentum63).sum().sum(),'Median:',df.net_sharpe.median())
