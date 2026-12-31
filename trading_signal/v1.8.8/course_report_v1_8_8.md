@@ -174,7 +174,7 @@ ML 組最後領先 6.91 個百分點，當中 6.87 點來自最後 40 日空倉�
 | 資料處理與特徵工程（Data Processing & Feature Engineering） | — | 負責 |
 | 模型與策略開發（Model & Strategy Development） | — | 負責 |
 | 回測與風險分析（Backtesting & Risk Analysis） | — | 負責 |
-| 結果解讀與驗證（Result Interpretation & Validation） | 結果解讀 | 結果解讀與驗證 |
+| 結果解讀與驗證（Result Interpretation & Validation） | 結果解讀與驗證 | 結果解讀與驗證 |
 | 文件撰寫與簡報（Documentation & Presentation） | 共同參與 | 共同參與 |
 
 兩人共同設計研究、解讀績效差異並製作報告與簡報。楊皓鈞整理年度與市場別結果，以交易實例、績效圖表和中文講稿說明研究發現。張哲維處理行情資料、建立模型特徵，將獲利機率與年度門檻轉為開倉及加碼規則，並以逐日帳本驗證空倉、整數口數與風險曝險對績效的影響。
